@@ -1,0 +1,1181 @@
+{
+ "meta": {
+  "motor": {
+   "nome": "C2",
+   "alfa_parede": 0.4,
+   "desvao": 0.0,
+   "lambda_empirico": "C2"
+  },
+  "gerado_por": "studies/a15_expedito/regua_ocupacao_a11.py",
+  "decisao": "MEMORIA_Artigo15 §14.1; DECISOES_Artigo15 §35 (a)",
+  "eixo": "fin30",
+  "dominio_d": "(-1, +3]",
+  "entradas": [
+   {
+    "caminho": "studies/a15_expedito/resultados/grelha_expedito_C2.json",
+    "sha256_lf": "20f287cbee4df22faf370fe8be63361c501b5b051b60a8b166767caff1a8d8d3"
+   },
+   {
+    "caminho": "studies/a15_expedito/resultados/coeficientes_expedito_declives.csv",
+    "sha256_lf": "b4bf8786d1354d50cacf37971875a2c627201e039cb048bd4f70c450429aff55"
+   },
+   {
+    "caminho": "studies/a15_expedito/resultados/coeficientes_expedito_f0.csv",
+    "sha256_lf": "70e682dfeb3530e04c7ab7be77d3e32592a6616c0226f4328194038d457c8282"
+   }
+  ],
+  "ocupacao": "e4.medidas.LAMBDA_EMPIRICO dentro de motor_a11.motor('C2'): a tabela recalculada pela regra (d) do A11, lambda_C2 = lambda_C0 x N_C0 / N_C2; ICESD 2020; arrefecimento PROVISORIO no motor",
+  "aritmetica": "Fraction exacta sobre os float lidos; motor so no confronto",
+  "tau_motor": 1e-09,
+  "migracao": "PREREGISTO_migracao_C2_2026-12-02.md (DECISOES_Artigo15 §35.13)"
+ },
+ "totais_por_uso": {
+  "aqs": {
+   "dentro": 24,
+   "cruza": 0,
+   "empata": 0
+  },
+  "aquecimento": {
+   "dentro": 10,
+   "cruza": 14,
+   "empata": 0
+  },
+  "arrefecimento": {
+   "dentro": 24,
+   "cruza": 0,
+   "empata": 0
+  }
+ },
+ "conjunto_trocam": [
+  "RB2|Coimbra",
+  "RB4|Coimbra",
+  "RB4|Évora",
+  "RB5|Coimbra",
+  "RB5|Bragança",
+  "RB5|Évora",
+  "RB6|Coimbra",
+  "RB6|Bragança",
+  "RB6|Évora",
+  "RB7|Coimbra",
+  "RB7|Bragança",
+  "RB7|Évora",
+  "RB8|Coimbra",
+  "RB8|Évora"
+ ],
+ "confronto_motor": {
+  "desvio_rel_max": 4.653097628131657e-16,
+  "vencedores_diferentes": [],
+  "concorda": true
+ },
+ "controlos_negativos": {
+  "CN1": true,
+  "CN2": true,
+  "CN3": true
+ },
+ "celulas": {
+  "RB1|Coimbra": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3896,
+     "d": -0.6104,
+     "margem_neg": -0.7731094972482051,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.1750993694998857,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.7895388714957572,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.1382428147994128,
+     "d": -0.8617571852005872,
+     "margem_neg": -0.8621268600626114,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.9995712059568619,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.22127373671645897,
+     "d": -0.778726263283541,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 151.52454534495365,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB1|Bragança": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3896,
+     "d": -0.6104,
+     "margem_neg": -0.7731094972482051,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.1750993694998857,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.7895388714957572,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.07314709730568295,
+     "d": -0.9268529026943171,
+     "margem_neg": -0.9476394477982559,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.9780649221048846,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.1896090586971996,
+     "d": -0.8103909413028004,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 157.59040133298782,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB1|Évora": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3896,
+     "d": -0.6104,
+     "margem_neg": -0.7731094972482051,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.1750993694998857,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.7895388714957572,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.15676332725702452,
+     "d": -0.8432366727429754,
+     "margem_neg": -0.8928873148406918,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.9443931599514604,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.05910503560154668,
+     "d": -0.9408949643984533,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 159.06083123514168,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB2|Coimbra": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3637,
+     "d": -0.6363,
+     "margem_neg": -0.8220657371615533,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.3509514117923818,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.7740256906911492,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.22586856354538318,
+     "d": -0.7741314364546168,
+     "margem_neg": -0.7413590183441684,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 1.0442058669275325,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 2.137608144966339
+    },
+    "arrefecimento": {
+     "lambda": 0.08908719151685927,
+     "d": -0.9109128084831407,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-6-1",
+    "fin30_vencedor_base_m2": 143.81378128911007,
+    "perda_eur_m2": 2.137608144966339
+   }
+  },
+  "RB2|Bragança": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3637,
+     "d": -0.6363,
+     "margem_neg": -0.8220657371615533,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.3509514117923818,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.7740256906911492,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.11489020382524832,
+     "d": -0.8851097961747517,
+     "margem_neg": -0.9098906542038582,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.9727650153184731,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.07914628038998625,
+     "d": -0.9208537196100137,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 151.96887021018892,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB2|Évora": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3637,
+     "d": -0.6363,
+     "margem_neg": -0.8220657371615533,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.3509514117923818,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.7740256906911492,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.25617600778686656,
+     "d": -0.7438239922131334,
+     "margem_neg": -0.8088444110511804,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.919613193897766,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.03157762125756986,
+     "d": -0.9684223787424301,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 154.013265287593,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB3|Coimbra": {
+   "vencedor_base": "3-6-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.6987,
+     "d": -0.3013,
+     "margem_neg": -0.8057657007633934,
+     "rival_neg": "0-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.3739300391100593,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.7301717427165478,
+     "d": -0.26982825728345217,
+     "margem_neg": -0.6897485438685508,
+     "rival_neg": "3-0-1",
+     "margem_pos": 0.18829949273828323,
+     "rival_pos": "3-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.3911980093065261,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.14198332638623992,
+     "d": -0.8580166736137601,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-6-1",
+    "fin30_vencedor_base_m2": 124.98347603820743,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB3|Bragança": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.6987,
+     "d": -0.3013,
+     "margem_neg": -0.8057657007633929,
+     "rival_neg": "0-1-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.3739300391100595,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.2918132160934103,
+     "d": -0.7081867839065896,
+     "margem_neg": -0.7248508953157846,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.9770102906447606,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.12133081169188022,
+     "d": -0.8786691883081198,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 145.1948542754017,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB3|Évora": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.6987,
+     "d": -0.3013,
+     "margem_neg": -0.8057657007633929,
+     "rival_neg": "0-1-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.3739300391100595,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.8339361838937658,
+     "d": -0.16606381610623422,
+     "margem_neg": -0.2666851727775814,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.6226960965870173,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.0426741192601614,
+     "d": -0.9573258807398386,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 147.6241620114094,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB4|Coimbra": {
+   "vencedor_base": "3-6-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.7703,
+     "d": -0.22970000000000002,
+     "margem_neg": -0.8033217332893855,
+     "rival_neg": "0-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.2859377388676397,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 3.6172228462922402,
+     "d": 2.6172228462922402,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": 1.3588549556091447,
+     "rival_pos": "3-1-1",
+     "classe": "cruza",
+     "fracao_da_margem": 1.9260501906320067,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 11.971736687496936
+    },
+    "arrefecimento": {
+     "lambda": 0.17012336293899458,
+     "d": -0.8298766370610055,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 169.42918206829998,
+    "perda_eur_m2": 11.971736687496936
+   }
+  },
+  "RB4|Bragança": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.7703,
+     "d": -0.22970000000000002,
+     "margem_neg": -0.8033217332893855,
+     "rival_neg": "0-1-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.2859377388676397,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 1.300501504975994,
+     "d": 0.30050150497599404,
+     "margem_neg": -0.5389839915246034,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.1419478656429086,
+     "d": -0.8580521343570914,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 191.8517402437774,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB4|Évora": {
+   "vencedor_base": "3-6-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.7703,
+     "d": -0.22970000000000002,
+     "margem_neg": -0.8033217332893855,
+     "rival_neg": "0-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.2859377388676397,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 4.129854581952152,
+     "d": 3.129854581952152,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": 0.3531899521663753,
+     "rival_pos": "3-1-1",
+     "classe": "cruza",
+     "fracao_da_margem": 8.861675035641412,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 46.04849376806875
+    },
+    "arrefecimento": {
+     "lambda": 0.04948558886741023,
+     "d": -0.9505144111325897,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 244.32506430617144,
+    "perda_eur_m2": 46.04849376806875
+   }
+  },
+  "RB5|Coimbra": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3379,
+     "d": -0.6621,
+     "margem_neg": -0.7823388139349103,
+     "rival_neg": "0-1-1",
+     "margem_pos": 0.4272633025795836,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.846308515194142,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.05474982963673681,
+     "d": -0.9452501703632632,
+     "margem_neg": -0.8357957459297657,
+     "rival_neg": "3-0-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 1.130958341157548,
+     "vencedor_so_este_uso": "3-0-1",
+     "perda_so_este_uso_eur_m2": 36.87887113389097
+    },
+    "arrefecimento": {
+     "lambda": 0.05889849791029259,
+     "d": -0.9411015020897074,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-0-1",
+    "fin30_vencedor_base_m2": 149.85632904912592,
+    "perda_eur_m2": 36.87887113389097
+   }
+  },
+  "RB5|Bragança": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3379,
+     "d": -0.6621,
+     "margem_neg": -0.7823388139349103,
+     "rival_neg": "0-1-1",
+     "margem_pos": 0.4272633025795836,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.846308515194142,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.028249334756036696,
+     "d": -0.9717506652439633,
+     "margem_neg": -0.9398979769335023,
+     "rival_neg": "3-0-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 1.0338895168328621,
+     "vencedor_so_este_uso": "3-0-1",
+     "perda_so_este_uso_eur_m2": 29.321467512686322
+    },
+    "arrefecimento": {
+     "lambda": 0.052486474808670046,
+     "d": -0.9475135251913299,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-0-1",
+    "fin30_vencedor_base_m2": 152.04624614500756,
+    "perda_eur_m2": 29.321467512686322
+   }
+  },
+  "RB5|Évora": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3379,
+     "d": -0.6621,
+     "margem_neg": -0.7823388139349103,
+     "rival_neg": "0-1-1",
+     "margem_pos": 0.4272633025795836,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.846308515194142,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.06241110738461977,
+     "d": -0.9375888926153803,
+     "margem_neg": -0.8737126425043652,
+     "rival_neg": "3-0-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 1.0731089914504652,
+     "vencedor_so_este_uso": "3-0-1",
+     "perda_so_este_uso_eur_m2": 27.98389987682921
+    },
+    "arrefecimento": {
+     "lambda": 0.020672187858934814,
+     "d": -0.9793278121410652,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-0-1",
+    "fin30_vencedor_base_m2": 152.57288650018006,
+    "perda_eur_m2": 27.98389987682921
+   }
+  },
+  "RB6|Coimbra": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3414,
+     "d": -0.6586000000000001,
+     "margem_neg": -0.7790887016873573,
+     "rival_neg": "0-1-1",
+     "margem_pos": 0.6794867562551794,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.8453466191636436,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.0626925661018365,
+     "d": -0.9373074338981635,
+     "margem_neg": -0.793230817818764,
+     "rival_neg": "3-0-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 1.1816326507277959,
+     "vencedor_so_este_uso": "3-0-1",
+     "perda_so_este_uso_eur_m2": 37.532099669821214
+    },
+    "arrefecimento": {
+     "lambda": 0.07731252379168166,
+     "d": -0.9226874762083184,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-0-1",
+    "fin30_vencedor_base_m2": 144.9644582111806,
+    "perda_eur_m2": 37.532099669821214
+   }
+  },
+  "RB6|Bragança": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3414,
+     "d": -0.6586000000000001,
+     "margem_neg": -0.7790887016873573,
+     "rival_neg": "0-1-1",
+     "margem_pos": 0.6794867562551794,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.8453466191636436,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.031102598477659813,
+     "d": -0.9688974015223402,
+     "margem_neg": -0.9307506425068109,
+     "rival_neg": "3-0-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 1.0409849397608664,
+     "vencedor_so_este_uso": "3-0-1",
+     "perda_so_este_uso_eur_m2": 29.671333760966807
+    },
+    "arrefecimento": {
+     "lambda": 0.0717894004655904,
+     "d": -0.9282105995344097,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-0-1",
+    "fin30_vencedor_base_m2": 147.38622199928747,
+    "perda_eur_m2": 29.671333760966807
+   }
+  },
+  "RB6|Évora": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3414,
+     "d": -0.6586000000000001,
+     "margem_neg": -0.7790887016873573,
+     "rival_neg": "0-1-1",
+     "margem_pos": 0.6794867562551794,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.8453466191636436,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.07140428450669334,
+     "d": -0.9285957154933067,
+     "margem_neg": -0.8490319589698337,
+     "rival_neg": "3-0-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 1.0937111444191228,
+     "vencedor_so_este_uso": "3-0-1",
+     "perda_so_este_uso_eur_m2": 28.38738784372166
+    },
+    "arrefecimento": {
+     "lambda": 0.03469069673365992,
+     "d": -0.9653093032663401,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-0-1",
+    "fin30_vencedor_base_m2": 148.58893915409283,
+    "perda_eur_m2": 28.38738784372166
+   }
+  },
+  "RB7|Coimbra": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3955,
+     "d": -0.6045,
+     "margem_neg": -0.8238817730934475,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.1737979630545352,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.7337217787089405,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.41249984919246463,
+     "d": -0.5875001508075354,
+     "margem_neg": -0.11902165315906883,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 4.936077891829979,
+     "vencedor_so_este_uso": "3-0-1",
+     "perda_so_este_uso_eur_m2": 16.96882025585167
+    },
+    "arrefecimento": {
+     "lambda": 0.1154647292937051,
+     "d": -0.8845352707062949,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-0-1",
+    "fin30_vencedor_base_m2": 139.93867194216756,
+    "perda_eur_m2": 16.96882025585167
+   }
+  },
+  "RB7|Bragança": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3955,
+     "d": -0.6045,
+     "margem_neg": -0.8238817730934475,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.1737979630545352,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.7337217787089405,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.1680814189047718,
+     "d": -0.8319185810952282,
+     "margem_neg": -0.7895357798927435,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 1.053680659296077,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 3.22905922405304
+    },
+    "arrefecimento": {
+     "lambda": 0.10174077204607888,
+     "d": -0.8982592279539211,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-6-1",
+    "fin30_vencedor_base_m2": 146.34020517054626,
+    "perda_eur_m2": 3.22905922405304
+   }
+  },
+  "RB7|Évora": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.3955,
+     "d": -0.6045,
+     "margem_neg": -0.8238817730934475,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.1737979630545352,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.7337217787089405,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.4706527364771679,
+     "d": -0.5293472635228321,
+     "margem_neg": -0.4494628913495737,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "cruza",
+     "fracao_da_margem": 1.1777329646356227,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 2.32669714210711
+    },
+    "arrefecimento": {
+     "lambda": 0.04229406602147354,
+     "d": -0.9577059339785264,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-6-1",
+    "fin30_vencedor_base_m2": 147.79340376527907,
+    "perda_eur_m2": 2.32669714210711
+   }
+  },
+  "RB8|Coimbra": {
+   "vencedor_base": "3-6-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.4308,
+     "d": -0.5691999999999999,
+     "margem_neg": -0.8203209497809788,
+     "rival_neg": "0-6-1",
+     "margem_pos": 1.5264001638155689,
+     "rival_pos": "6-6-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.6938747573763334,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 2.3323498735753416,
+     "d": 1.3323498735753416,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": 1.3210402519284348,
+     "rival_pos": "3-1-1",
+     "classe": "cruza",
+     "fracao_da_margem": 1.008561148405885,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0858189658900094
+    },
+    "arrefecimento": {
+     "lambda": 0.25825857482077097,
+     "d": -0.741741425179229,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 149.13485468759745,
+    "perda_eur_m2": 0.0858189658900094
+   }
+  },
+  "RB8|Bragança": {
+   "vencedor_base": "3-1-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.4308,
+     "d": -0.5691999999999999,
+     "margem_neg": -0.8203209497809788,
+     "rival_neg": "0-1-1",
+     "margem_pos": 1.5264001638155655,
+     "rival_pos": "6-1-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.6938747573763334,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 0.8200531812972216,
+     "d": -0.1799468187027784,
+     "margem_neg": -0.5622940479089283,
+     "rival_neg": "3-6-1",
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": 0.3200226276126675,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "arrefecimento": {
+     "lambda": 0.22082781850463415,
+     "d": -0.7791721814953658,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 167.35690348054604,
+    "perda_eur_m2": 0.0
+   }
+  },
+  "RB8|Évora": {
+   "vencedor_base": "3-6-1",
+   "por_uso": {
+    "aqs": {
+     "lambda": 0.4308,
+     "d": -0.5691999999999999,
+     "margem_neg": -0.8203209497809788,
+     "rival_neg": "0-6-1",
+     "margem_pos": 1.5264001638155689,
+     "rival_pos": "6-6-1",
+     "classe": "dentro",
+     "fracao_da_margem": 0.6938747573763334,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    },
+    "aquecimento": {
+     "lambda": 2.6575860785094165,
+     "d": 1.6575860785094165,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": 0.3087093514233357,
+     "rival_pos": "3-1-1",
+     "classe": "cruza",
+     "fracao_da_margem": 5.369406760329572,
+     "vencedor_so_este_uso": "3-1-1",
+     "perda_so_este_uso_eur_m2": 18.15293818768721
+    },
+    "arrefecimento": {
+     "lambda": 0.09038842216048072,
+     "d": -0.9096115778395193,
+     "margem_neg": null,
+     "rival_neg": null,
+     "margem_pos": null,
+     "rival_pos": null,
+     "classe": "dentro",
+     "fracao_da_margem": null,
+     "vencedor_so_este_uso": "3-6-1",
+     "perda_so_este_uso_eur_m2": 0.0
+    }
+   },
+   "conjunto": {
+    "vencedor": "3-1-1",
+    "fin30_vencedor_base_m2": 189.1867059793906,
+    "perda_eur_m2": 18.15293818768721
+   }
+  }
+ }
+}

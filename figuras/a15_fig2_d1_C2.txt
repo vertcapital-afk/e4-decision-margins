@@ -1,0 +1,42 @@
+A15 — Figura 2: o ensaio D1 por celula, configuracao C2 do A11 (gerado por figura2_d1.py --motor C2; DECISOES §35.9 e §35.13)
+Entradas: d1_regra_do_equipamento_C2.json (SHA-256 em CRLF c5958aa4212a3c9f…, o que o auditor leu);
+          R2_E3_resultado_C2.txt (SHA-256 LF 7bbfa38d276ec494…, codigo do auditor externo, ronda 2, corrido pela cadeia sem alteracao a 02/12/2026).
+perda = FIN30_E(vencedor sob L) - FIN30_E(vencedor sob E), €/m² (equacao 2); % sobre FIN30_E do vencedor sob E.
+folga Dp = 2.º menos 1.º triplo sob Dp (auditor). * = Dp difere de L (marcada na figura).
+
+celula                L      E     Dp     perda  perda %  folga Dp
+RB1|Coimbra       3-1-1  6-1-1  3-1-1    58.193   20.211   10.3813
+RB1|Bragança      3-1-1  6-1-1  3-1-1    58.193   12.380    5.5593
+RB1|Évora         3-1-1  6-1-1  3-1-1    58.193   16.222    8.3142
+RB2|Coimbra       3-1-1  6-1-1  3-1-1    46.662   18.940    5.6089
+RB2|Bragança      3-1-1  6-1-1  3-1-1    46.662   11.863    4.7725
+RB2|Évora         3-1-1  6-1-1  3-1-1    46.662   14.989    9.4203
+RB3|Coimbra       3-6-1  6-1-1  6-3-1*   75.395   46.293    0.0029
+RB3|Bragança      3-1-1  6-1-1  3-1-1    27.629   11.635    6.5603
+RB3|Évora         3-1-1  6-1-1  3-1-1    27.629   13.751    5.6709
+RB4|Coimbra       3-6-1  6-1-1  6-3-1*   62.851   42.317    1.0299
+RB4|Bragança      3-1-1  6-1-1  3-1-1    25.485   12.965    1.3739
+RB4|Évora         3-6-1  6-1-1  3-1-1*   69.921   39.847    0.2547
+RB5|Coimbra       3-1-1  6-1-1  3-1-1    72.505   24.230    2.6783
+RB5|Bragança      3-1-1  6-1-1  3-1-1    72.505   15.459    6.8571
+RB5|Évora         3-1-1  6-1-1  3-1-1    72.505   19.391    6.9714
+RB6|Coimbra       3-1-1  6-1-1  3-1-1    67.094   25.213    0.4183
+RB6|Bragança      3-1-1  6-1-1  3-1-1    67.094   16.070    9.0634
+RB6|Évora         3-1-1  6-1-1  3-1-1    67.094   19.673    5.9781
+RB7|Coimbra       3-1-1  6-1-1  6-1-1*   49.424   25.173    2.4278
+RB7|Bragança      3-1-1  6-1-1  3-1-1    49.424   18.487    6.4746
+RB7|Évora         3-1-1  6-1-1  6-1-1*   49.424   21.060    9.1887
+RB8|Coimbra       3-6-1  6-1-1  6-3-1*   91.723   52.471    1.3842
+RB8|Bragança      3-1-1  6-1-1  6-1-1*   44.149   20.508    0.1168
+RB8|Évora         3-6-1  6-1-1  6-1-1*   97.592   48.981    5.2661
+
+Contagens (conferidas contra o registo da migracao, PREREGISTO_migracao_C2 §9, antes de desenhar):
+  L: {'3-1-1': 19, '3-6-1': 5}
+  E: {'6-1-1': 24}
+  dp_igual_L: 16
+  dp_igual_E: ['RB7|Coimbra', 'RB7|Évora', 'RB8|Bragança', 'RB8|Évora']
+  dp_outro: {'RB3|Coimbra': '6-3-1', 'RB4|Coimbra': '6-3-1', 'RB4|Évora': '3-1-1', 'RB8|Coimbra': '6-3-1'}
+  perda_min: ('RB4|Bragança', 25.485)
+  perda_max: ('RB8|Évora', 97.592)
+  perda_mediana: 58.193
+  marcadas (Dp != L): 8 — RB3|Coimbra, RB4|Coimbra, RB4|Évora, RB7|Coimbra, RB7|Évora, RB8|Coimbra, RB8|Bragança, RB8|Évora

@@ -1,0 +1,333 @@
+{
+ "meta": {
+  "motor": {
+   "nome": "C2",
+   "alfa_parede": 0.4,
+   "desvao": 0.0,
+   "lambda_empirico": "C2"
+  },
+  "gerado_por": "studies/a15_expedito/r3b_s1_cenario_limite.py",
+  "preregisto": [
+   "PREREGISTO_R3B_teste_economico_E_Astra_2026-09-26.md",
+   "ADENDA_R3B_ambito_reduzido_2026-09-27.md",
+   "ADENDA2_R3B_cenario_limite_2026-09-27.md"
+  ],
+  "sha_d1_lf": "28c1cea94a42d197894babddc6047f80d60c20412592fdea40ac70c4bcfb032f",
+  "sha_dados_lf": "77ac6e7ec66fd11353b8e5ba139064a24b4e7072a110ff8d4517f8eb1fb183b3",
+  "cenario_limite": {
+   "estatuto": "HIPOTETICO - elegibilidade INDETERMINADA (R4)",
+   "composicao": {
+    "caldeira": "C-a 1625.20",
+    "acumulador": "T-a 510.72",
+    "instalacao_caldeira": "109.26 (so mao-de-obra, adenda 2 §6)",
+    "instalacao_acumulador": "0 (sem valor, adenda 2 §6)",
+    "conduta_fumos": "0 (adenda 2 §2)"
+   },
+   "capex_t2_sem_iva": 2245.18,
+   "eficiencia": 0.95,
+   "eficiencia_origem": "maior rendimento pontual documentado (C-b, carga reduzida), aplicado como eta anual - hipotese favoravel",
+   "lc_anos": 20,
+   "grupo_manut": 3,
+   "classe_escala": "O",
+   "embc": 225.0
+  },
+  "estatuto": "HIPOTETICO",
+  "leitura": "NA CONFIGURACAO HIPOTETICA ENSAIADA, NAS 24 CELULAS E SOB OS PRESSUPOSTOS DECLARADOS, A OPCAO ACRESCENTADA NAO ALTERA A DECISAO PELO LIMIAR FIXADO (delta_c <= eps_c em todas). Nao se conclui inexistencia de alternativa S1 competitiva nem elegibilidade tecnica.",
+  "sha_grelha_lf": "20f287cbee4df22faf370fe8be63361c501b5b051b60a8b166767caff1a8d8d3",
+  "migracao": "PREREGISTO_migracao_C2_2026-12-02.md (DECISOES_Artigo15 §35.13)"
+ },
+ "resumo": {
+  "celulas": 24,
+  "sensiveis": 0
+ },
+ "celulas": {
+  "RB1|Coimbra": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 287.93332762234684,
+   "eps_c": 2.8793332762234685,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 314.0754714745688,
+   "diferenca_condicionada_novo": -26.142143852221977,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1193.2284654359057,
+   "capex_t2_bate_por_eps": 1077.365012324837
+  },
+  "RB1|Bragança": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 470.0655118267083,
+   "eps_c": 4.7006551182670835,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 496.2076556789301,
+   "diferenca_condicionada_novo": -26.142143852221807,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1193.2284654359125,
+   "capex_t2_bate_por_eps": 1004.0756020338033
+  },
+  "RB1|Évora": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 358.72851266813234,
+   "eps_c": 3.5872851266813233,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 384.87065652035415,
+   "diferenca_condicionada_novo": -26.142143852221807,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1193.2284654359125,
+   "capex_t2_bate_por_eps": 1048.8772555556789
+  },
+  "RB2|Coimbra": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 246.36550467155575,
+   "eps_c": 2.463655046715558,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 265.4442200961987,
+   "diferenca_condicionada_novo": -19.07871542464295,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1327.4146183504606,
+   "capex_t2_bate_por_eps": 1208.9025873317878
+  },
+  "RB2|Bragança": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 393.32132595146885,
+   "eps_c": 3.9332132595146887,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 412.4000413761117,
+   "diferenca_condicionada_novo": -19.078715424642837,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1327.4146183504677,
+   "capex_t2_bate_por_eps": 1138.2107391645047
+  },
+  "RB2|Évora": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 311.3052736917068,
+   "eps_c": 3.1130527369170684,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 330.3839891163497,
+   "diferenca_condicionada_novo": -19.078715424642894,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1327.414618350465,
+   "capex_t2_bate_por_eps": 1177.663863669072
+  },
+  "RB3|Coimbra": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 162.86416751770605,
+   "eps_c": 1.6286416751770605,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 171.27937754796062,
+   "diferenca_condicionada_novo": -8.41521003025457,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1670.3851609263916,
+   "capex_t2_bate_por_eps": 1559.1419683944941
+  },
+  "RB3|Bragança": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 237.463199196765,
+   "eps_c": 2.37463199196765,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 245.87840922701955,
+   "diferenca_condicionada_novo": -8.415210030254542,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1670.3851609263954,
+   "capex_t2_bate_por_eps": 1508.187638966175
+  },
+  "RB3|Évora": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 200.92492395469236,
+   "eps_c": 2.0092492395469237,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 209.34013398494693,
+   "diferenca_condicionada_novo": -8.41521003025457,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1670.3851609263916,
+   "capex_t2_bate_por_eps": 1533.1448437920599
+  },
+  "RB4|Coimbra": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 148.52308526000246,
+   "eps_c": 1.4852308526000246,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 155.75864468151573,
+   "diferenca_condicionada_novo": -7.235559421513273,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1725.6126981262178,
+   "capex_t2_bate_por_eps": 1618.9620106271034
+  },
+  "RB4|Bragança": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 196.5719045695741,
+   "eps_c": 1.965719045695741,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 203.80746399108736,
+   "diferenca_condicionada_novo": -7.235559421513273,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1725.6126981262169,
+   "capex_t2_bate_por_eps": 1584.4593634196597
+  },
+  "RB4|Évora": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 175.47358140314515,
+   "eps_c": 1.7547358140314515,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 182.7091408246584,
+   "diferenca_condicionada_novo": -7.235559421513244,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1725.612698126219,
+   "capex_t2_bate_por_eps": 1599.6095379991837
+  },
+  "RB5|Coimbra": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 299.23165061783567,
+   "eps_c": 2.9923165061783568,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 333.7256436983231,
+   "diferenca_condicionada_novo": -34.49399308048743,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1069.5877915463461,
+   "capex_t2_bate_por_eps": 967.6064418753368
+  },
+  "RB5|Bragança": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 469.022945911156,
+   "eps_c": 4.69022945911156,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 503.5169389916435,
+   "diferenca_condicionada_novo": -34.493993080487485,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1069.5877915463443,
+   "capex_t2_bate_por_eps": 909.7397508998012
+  },
+  "RB5|Évora": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 373.90865206240255,
+   "eps_c": 3.7390865206240256,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 408.40264514289,
+   "diferenca_condicionada_novo": -34.49399308048743,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1069.5877915463461,
+   "capex_t2_bate_por_eps": 942.1557203992625
+  },
+  "RB6|Coimbra": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 266.10986355269,
+   "eps_c": 2.6610986355269,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 297.43770420431747,
+   "diferenca_condicionada_novo": -31.32784065162747,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1112.2803701617206,
+   "capex_t2_bate_por_eps": 1016.0478307832055
+  },
+  "RB6|Bragança": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 417.50817004990967,
+   "eps_c": 4.1750817004990965,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 448.8360107015371,
+   "diferenca_condicionada_novo": -31.32784065162741,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1112.2803701617227,
+   "capex_t2_bate_por_eps": 961.2980996108065
+  },
+  "RB6|Évora": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 341.04455062084963,
+   "eps_c": 3.4104455062084966,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 372.3723912724771,
+   "diferenca_condicionada_novo": -31.32784065162747,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1112.2803701617206,
+   "capex_t2_bate_por_eps": 988.949416888167
+  },
+  "RB7|Coimbra": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 196.33818386905256,
+   "eps_c": 1.9633818386905255,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 216.9857399397888,
+   "diferenca_condicionada_novo": -20.647556070736243,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1291.8789306663266,
+   "capex_t2_bate_por_eps": 1201.2292673395007
+  },
+  "RB7|Bragança": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 267.3511009282871,
+   "eps_c": 2.6735110092828713,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 287.9986569990234,
+   "diferenca_condicionada_novo": -20.6475560707363,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1291.878930666324,
+   "capex_t2_bate_por_eps": 1168.4424864066114
+  },
+  "RB7|Évora": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 234.68752518861373,
+   "eps_c": 2.3468752518861375,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 255.33508125935003,
+   "diferenca_condicionada_novo": -20.6475560707363,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1291.878930666324,
+   "capex_t2_bate_por_eps": 1183.5233131999705
+  },
+  "RB8|Coimbra": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 174.80710647267296,
+   "eps_c": 1.7480710647267297,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 192.4629633696872,
+   "diferenca_condicionada_novo": -17.655856897014246,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1362.053775842317,
+   "capex_t2_bate_por_eps": 1274.6172153878379
+  },
+  "RB8|Bragança": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 215.2763203193963,
+   "eps_c": 2.1527632031939627,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 232.93217721641057,
+   "diferenca_condicionada_novo": -17.655856897014274,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1362.0537758423154,
+   "capex_t2_bate_por_eps": 1254.3749670350364
+  },
+  "RB8|Évora": {
+   "vencedor_E_ref": "6-1-1",
+   "fref": 199.24478278033646,
+   "eps_c": 1.9924478278033646,
+   "melhor_triplo_novo": "8-1-1",
+   "fin30_melhor_novo": 216.90063967735068,
+   "diferenca_condicionada_novo": -17.655856897014218,
+   "delta_c": 0.0,
+   "sensivel": false,
+   "capex_t2_empate": 1362.0537758423184,
+   "capex_t2_bate_por_eps": 1262.3937628923532
+  }
+ }
+}

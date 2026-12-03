@@ -1,0 +1,1023 @@
+{
+  "RB1|Coimbra": {
+    "rb": "RB1",
+    "cidade": "Coimbra",
+    "grupo": "geral",
+    "area_util": 80.0,
+    "e_aqs": 1782.9641666666666,
+    "e_aquecimento": 7680.4905130003735,
+    "e_arrefecimento": 934.0152280510001,
+    "e_total": 10397.469907718041,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 282.75644250875456
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 287.9333276223471
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 293.5410895923802
+      }
+    ],
+    "ips": [
+      232.4190537769855,
+      404.5376361634367,
+      2793.5029786958307,
+      2841.8975099533563
+    ],
+    "margem_robustez_kwh": 7555.572397764685,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB1|Bragança": {
+    "rb": "RB1",
+    "cidade": "Bragança",
+    "grupo": "geral",
+    "area_util": 80.0,
+    "e_aqs": 1782.9641666666666,
+    "e_aquecimento": 20223.87653985463,
+    "e_arrefecimento": 1124.8604418390296,
+    "e_total": 23131.701148360327,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 464.88862671311597
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 470.06551182670853
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 476.1709164060588
+      }
+    ],
+    "ips": [
+      232.4190537769855,
+      404.5376361634367,
+      2793.5029786958307,
+      2841.8975099533563
+    ],
+    "margem_robustez_kwh": 20289.80363840697,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB1|Évora": {
+    "rb": "RB1",
+    "cidade": "Évora",
+    "grupo": "geral",
+    "area_util": 80.0,
+    "e_aqs": 1782.9641666666666,
+    "e_aquecimento": 9886.161865065185,
+    "e_arrefecimento": 4271.494699435021,
+    "e_total": 15940.620731166873,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 353.55162755454046
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 358.728512668133
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 373.03899219505854
+      }
+    ],
+    "ips": [
+      232.4190537769855,
+      404.5376361634367,
+      2793.5029786958307,
+      2841.8975099533563
+    ],
+    "margem_robustez_kwh": 13098.723221213517,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB2|Coimbra": {
+    "rb": "RB2",
+    "cidade": "Coimbra",
+    "grupo": "geral",
+    "area_util": 100.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 6749.914807150304,
+    "e_arrefecimento": 627.886637876064,
+    "e_total": 9755.087000581923,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 240.01713238630026
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 246.36550467155593
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 249.135455799258
+      }
+    ],
+    "ips": [
+      243.02655540505359,
+      423.0005528842659,
+      3373.984076611362,
+      4123.090147370145
+    ],
+    "margem_robustez_kwh": 5631.996853211778,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB2|Bragança": {
+    "rb": "RB2",
+    "cidade": "Bragança",
+    "grupo": "geral",
+    "area_util": 100.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 19374.28994062608,
+    "e_arrefecimento": 852.9122549654321,
+    "e_total": 22604.487751147066,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 386.9729536662133
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 393.3213259514689
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 396.560693452907
+      }
+    ],
+    "ips": [
+      243.02655540505359,
+      423.0005528842659,
+      3373.984076611362,
+      4123.090147370145
+    ],
+    "margem_robustez_kwh": 18481.39760377692,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB2|Évora": {
+    "rb": "RB2",
+    "cidade": "Évora",
+    "grupo": "geral",
+    "area_util": 100.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 9132.89850124138,
+    "e_arrefecimento": 4633.213946350162,
+    "e_total": 16143.398003147096,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 304.95690140645166
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 311.3052736917074
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 322.4305678469676
+      }
+    ],
+    "ips": [
+      243.02655540505359,
+      423.0005528842659,
+      3373.984076611362,
+      4123.090147370145
+    ],
+    "margem_robustez_kwh": 12020.307855776951,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB3|Coimbra": {
+    "rb": "RB3",
+    "cidade": "Coimbra",
+    "grupo": "geral",
+    "area_util": 155.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 2964.9608112791484,
+    "e_arrefecimento": 837.5958604456846,
+    "e_total": 6179.842227280389,
+    "vencedor": "3-6-1",
+    "top3": [
+      {
+        "triplo": "3-6-1",
+        "fin30_expedito_m2": 149.68004101167668
+      },
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 153.16066994967474
+      },
+      {
+        "triplo": "3-3-1",
+        "fin30_expedito_m2": 156.35389570985765
+      }
+    ],
+    "ips": [
+      265.28950597809364,
+      461.75039396864406,
+      3297.1689646275954
+    ],
+    "margem_robustez_kwh": 2882.6732626527937,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB3|Bragança": {
+    "rb": "RB3",
+    "cidade": "Bragança",
+    "grupo": "geral",
+    "area_util": 155.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 12804.916927043963,
+    "e_arrefecimento": 1128.5829723614106,
+    "e_total": 16310.78545496093,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 227.75970162873367
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 236.1251035798057
+      },
+      {
+        "triplo": "3-1-4",
+        "fin30_expedito_m2": 237.31373396098056
+      }
+    ],
+    "ips": [
+      265.28950597809364,
+      461.75039396864406,
+      3297.1689646275954,
+      5900.54698358746
+    ],
+    "margem_robustez_kwh": 10410.238471373468,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB3|Évora": {
+    "rb": "RB3",
+    "cidade": "Évora",
+    "grupo": "geral",
+    "area_util": 155.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 4804.56864806209,
+    "e_arrefecimento": 4873.680441825325,
+    "e_total": 12055.534645442971,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 191.22142638666134
+      },
+      {
+        "triplo": "3-6-1",
+        "fin30_expedito_m2": 199.20951533852784
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 200.92492395469276
+      }
+    ],
+    "ips": [
+      265.28950597809364,
+      461.75039396864406,
+      3297.1689646275954,
+      5900.54698358746
+    ],
+    "margem_robustez_kwh": 6154.987661855511,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB4|Coimbra": {
+    "rb": "RB4",
+    "cidade": "Coimbra",
+    "grupo": "rb4_rb8",
+    "area_util": 165.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 1624.47171995813,
+    "e_arrefecimento": 814.63543431373,
+    "e_total": 4816.392709827416,
+    "vencedor": "3-6-1",
+    "top3": [
+      {
+        "triplo": "3-6-1",
+        "fin30_expedito_m2": 125.56886528295968
+      },
+      {
+        "triplo": "3-6-0",
+        "fin30_expedito_m2": 126.59879034266763
+      },
+      {
+        "triplo": "3-3-1",
+        "fin30_expedito_m2": 132.51881928813162
+      }
+    ],
+    "ips": [
+      268.6275308601768,
+      467.5604025428495,
+      4001.7572755136857
+    ],
+    "margem_robustez_kwh": 814.6354343137305,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB4|Bragança": {
+    "rb": "RB4",
+    "cidade": "Bragança",
+    "grupo": "rb4_rb8",
+    "area_util": 165.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 8311.844049716216,
+    "e_arrefecimento": 1086.7292082012427,
+    "e_total": 11775.858813473014,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 186.54542523618534
+      },
+      {
+        "triplo": "3-1-0",
+        "fin30_expedito_m2": 187.91935226844848
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 194.63864109599044
+      }
+    ],
+    "ips": [
+      268.6275308601768,
+      467.5604025428495,
+      6209.178722425706,
+      10689.129605271772
+    ],
+    "margem_robustez_kwh": 1086.7292082012427,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB4|Évora": {
+    "rb": "RB4",
+    "cidade": "Évora",
+    "grupo": "rb4_rb8",
+    "area_util": 165.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 2831.748167162723,
+    "e_arrefecimento": 4076.168455514094,
+    "e_total": 9285.202178232374,
+    "vencedor": "3-6-1",
+    "top3": [
+      {
+        "triplo": "3-6-1",
+        "fin30_expedito_m2": 159.589763327147
+      },
+      {
+        "triplo": "3-6-0",
+        "fin30_expedito_m2": 164.74317043797527
+      },
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 165.44710206975657
+      }
+    ],
+    "ips": [
+      268.6275308601768,
+      467.5604025428495,
+      5209.033722718279
+    ],
+    "margem_robustez_kwh": 4076.1684555140946,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB5|Coimbra": {
+    "rb": "RB5",
+    "cidade": "Coimbra",
+    "grupo": "geral",
+    "area_util": 65.0,
+    "e_aqs": 1782.9641666666666,
+    "e_aquecimento": 5453.818078143156,
+    "e_arrefecimento": 1396.7691408557625,
+    "e_total": 8633.551385665585,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 296.9149700420412
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 299.231650617836
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 310.2834061772739
+      }
+    ],
+    "ips": [
+      222.96484998565882,
+      388.0820952282218,
+      2678.504296022923
+    ],
+    "margem_robustez_kwh": 5955.047089642662,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB5|Bragança": {
+    "rb": "RB5",
+    "cidade": "Bragança",
+    "grupo": "geral",
+    "area_util": 65.0,
+    "e_aqs": 1782.9641666666666,
+    "e_aquecimento": 14900.332528996854,
+    "e_arrefecimento": 1607.8525703142977,
+    "e_total": 18291.14926597782,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 466.7062653353616
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 469.0229459111564
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 480.7521355764655
+      }
+    ],
+    "ips": [
+      222.96484998565882,
+      388.0820952282218,
+      2678.504296022923
+    ],
+    "margem_robustez_kwh": 15612.644969954898,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB5|Évora": {
+    "rb": "RB5",
+    "cidade": "Évora",
+    "grupo": "geral",
+    "area_util": 65.0,
+    "e_aqs": 1782.9641666666666,
+    "e_aquecimento": 7091.288844073013,
+    "e_arrefecimento": 4566.260047701219,
+    "e_total": 13440.513058440898,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 371.59197148660854
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 373.90865206240335
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 395.13231568707135
+      }
+    ],
+    "ips": [
+      222.96484998565882,
+      388.0820952282218,
+      2678.504296022923
+    ],
+    "margem_robustez_kwh": 10762.008762417976,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB6|Coimbra": {
+    "rb": "RB6",
+    "cidade": "Coimbra",
+    "grupo": "geral",
+    "area_util": 70.0,
+    "e_aqs": 1782.9641666666666,
+    "e_aquecimento": 4540.988422287721,
+    "e_arrefecimento": 1108.289547086708,
+    "e_total": 7432.242136041095,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 262.68875482203003
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 266.10986355269023
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 274.68193497182466
+      }
+    ],
+    "ips": [
+      226.29415643120927,
+      393.87692890325366,
+      2721.9006290375605
+    ],
+    "margem_robustez_kwh": 4710.341507003535,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB6|Bragança": {
+    "rb": "RB6",
+    "cidade": "Bragança",
+    "grupo": "geral",
+    "area_util": 70.0,
+    "e_aqs": 1782.9641666666666,
+    "e_aquecimento": 13558.775075468977,
+    "e_arrefecimento": 1376.1949100023849,
+    "e_total": 16717.934152138027,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 414.08706131924976
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 417.50817004991
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 426.8786214528178
+      }
+    ],
+    "ips": [
+      226.29415643120927,
+      393.87692890325366,
+      2721.9006290375605
+    ],
+    "margem_robustez_kwh": 13996.033523100466,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB6|Évora": {
+    "rb": "RB6",
+    "cidade": "Évora",
+    "grupo": "geral",
+    "area_util": 70.0,
+    "e_aqs": 1782.9641666666666,
+    "e_aquecimento": 6219.438604116722,
+    "e_arrefecimento": 4644.667137557119,
+    "e_total": 12647.069908340507,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 337.6234418901902
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 341.04455062085043
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 360.15531769194666
+      }
+    ],
+    "ips": [
+      226.29415643120927,
+      393.87692890325366,
+      2721.9006290375605
+    ],
+    "margem_robustez_kwh": 9925.169279302947,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB7|Coimbra": {
+    "rb": "RB7",
+    "cidade": "Coimbra",
+    "grupo": "geral",
+    "area_util": 95.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 1789.3763031498174,
+    "e_arrefecimento": 802.4544579526832,
+    "e_total": 4969.116316658055,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 190.53197835687232
+      },
+      {
+        "triplo": "3-6-1",
+        "fin30_expedito_m2": 192.69831213614003
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 196.3381838690527
+      }
+    ],
+    "ips": [
+      240.5461733247312,
+      418.6833168950046,
+      3378.4062823588174,
+      3953.687332980824
+    ],
+    "margem_robustez_kwh": 1015.4289836772314,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB7|Bragança": {
+    "rb": "RB7",
+    "cidade": "Bragança",
+    "grupo": "geral",
+    "area_util": 95.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 7490.117686616275,
+    "e_arrefecimento": 1021.4601193756284,
+    "e_total": 10888.86336154746,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 261.54489541610695
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 267.3511009282873
+      },
+      {
+        "triplo": "3-1-2",
+        "fin30_expedito_m2": 271.7174709971638
+      }
+    ],
+    "ips": [
+      240.5461733247312,
+      418.6833168950046,
+      3378.4062823588174,
+      3953.687332980824
+    ],
+    "margem_robustez_kwh": 6935.176028566635,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB7|Évora": {
+    "rb": "RB7",
+    "cidade": "Évora",
+    "grupo": "geral",
+    "area_util": 95.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 2863.3887755352534,
+    "e_arrefecimento": 3370.7643699764085,
+    "e_total": 8611.438701067218,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 228.88131967643383
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 234.6875251886142
+      },
+      {
+        "triplo": "3-6-1",
+        "fin30_expedito_m2": 241.97229099330326
+      }
+    ],
+    "ips": [
+      240.5461733247312,
+      418.6833168950046,
+      3378.4062823588174,
+      3953.687332980824
+    ],
+    "margem_robustez_kwh": 4657.751368086394,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB8|Coimbra": {
+    "rb": "RB8",
+    "cidade": "Coimbra",
+    "grupo": "rb4_rb8",
+    "area_util": 105.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 824.5237744892729,
+    "e_arrefecimento": 696.736336462528,
+    "e_total": 3898.5456665073566,
+    "vencedor": "3-6-1",
+    "top3": [
+      {
+        "triplo": "3-6-1",
+        "fin30_expedito_m2": 157.9515962908711
+      },
+      {
+        "triplo": "3-6-0",
+        "fin30_expedito_m2": 159.3358172932565
+      },
+      {
+        "triplo": "6-6-1",
+        "fin30_expedito_m2": 164.7828711923902
+      }
+    ],
+    "ips": [
+      245.40962463664073,
+      427.1484107216214,
+      3201.8093300448286
+    ],
+    "margem_robustez_kwh": 696.736336462528,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB8|Bragança": {
+    "rb": "RB8",
+    "cidade": "Bragança",
+    "grupo": "rb4_rb8",
+    "area_util": 105.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 4372.234053749809,
+    "e_arrefecimento": 887.2789447307296,
+    "e_total": 7636.798554036095,
+    "vencedor": "3-1-1",
+    "top3": [
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 208.44504541787745
+      },
+      {
+        "triplo": "3-1-0",
+        "fin30_expedito_m2": 210.2078215011608
+      },
+      {
+        "triplo": "6-1-1",
+        "fin30_expedito_m2": 215.27632031939646
+      }
+    ],
+    "ips": [
+      245.40962463664073,
+      427.1484107216214,
+      4291.038424817123,
+      6749.5196093053655
+    ],
+    "margem_robustez_kwh": 887.2789447307296,
+    "n_trocos_envolvente": 5,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  },
+  "RB8|Évora": {
+    "rb": "RB8",
+    "cidade": "Évora",
+    "grupo": "rb4_rb8",
+    "area_util": 105.0,
+    "e_aqs": 2377.2855555555557,
+    "e_aquecimento": 1462.3207721257531,
+    "e_arrefecimento": 2650.6521802888715,
+    "e_total": 6490.25850797018,
+    "vencedor": "3-6-1",
+    "top3": [
+      {
+        "triplo": "3-6-1",
+        "fin30_expedito_m2": 188.2589534545192
+      },
+      {
+        "triplo": "3-1-1",
+        "fin30_expedito_m2": 192.41350787881774
+      },
+      {
+        "triplo": "3-6-0",
+        "fin30_expedito_m2": 193.52506091290593
+      }
+    ],
+    "ips": [
+      245.40962463664073,
+      427.1484107216214,
+      3839.606327681309
+    ],
+    "margem_robustez_kwh": 2650.6521802888715,
+    "n_trocos_envolvente": 4,
+    "verificacao": {
+      "i_reconstrucao_ok": true,
+      "ii_enumeracao_ok": true
+    },
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    }
+  }
+}

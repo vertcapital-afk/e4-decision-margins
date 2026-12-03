@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    },
+    "gerado": "2026-12-02",
+    "faixa_log": [
+      0.001,
+      1000.0
+    ],
+    "n_log": 241,
+    "n_sorteios": 40,
+    "faixa": [
+      0.4,
+      2.6
+    ],
+    "semente": 2026,
+    "desloc_controlo": 0.3,
+    "mutacao": "F0(rb,i,j,l=1) <- max_l F0(rb,i,j,l)",
+    "grelha": "studies/a15_expedito/resultados/grelha_expedito_C2.json",
+    "sha_grelha_lf": "20f287cbee4df22faf370fe8be63361c501b5b051b60a8b166767caff1a8d8d3",
+    "migracao": "PREREGISTO_migracao_C2_2026-12-02.md (DECISOES_Artigo15 §35.13)"
+  },
+  "diagnostico": {
+    "RB1|Coimbra": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB1|Bragança": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB1|Évora": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB2|Coimbra": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB2|Bragança": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB2|Évora": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB3|Coimbra": {
+      "vencedor": "3-6-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB3|Bragança": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB3|Évora": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB4|Coimbra": {
+      "vencedor": "3-6-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB4|Bragança": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB4|Évora": {
+      "vencedor": "3-6-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB5|Coimbra": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB5|Bragança": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB5|Évora": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB6|Coimbra": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB6|Bragança": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB6|Évora": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB7|Coimbra": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB7|Bragança": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB7|Évora": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB8|Coimbra": {
+      "vencedor": "3-6-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB8|Bragança": {
+      "vencedor": "3-1-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    },
+    "RB8|Évora": {
+      "vencedor": "3-6-1",
+      "opcao_ar": 1,
+      "n_trocas": 0,
+      "r_min_troca": null,
+      "domina_em_F0_e_declive": true
+    }
+  },
+  "sob_mutacao": {
+    "celulas_com_limiar_na_faixa": 11,
+    "acertos": 960,
+    "total": 960,
+    "taxa_pct": 100.0,
+    "controlo_negativo_taxa_pct": 96.5625,
+    "controlo_negativo_degrada": true,
+    "limiares": {
+      "RB1|Coimbra": {
+        "vencedor": "3-1-2",
+        "neg": -0.6182146639072281,
+        "pos": 5.93582075077448
+      },
+      "RB1|Bragança": {
+        "vencedor": "3-1-2",
+        "neg": -0.6829888362202262,
+        "pos": 4.75908082398592
+      },
+      "RB1|Évora": {
+        "vencedor": "3-1-2",
+        "neg": -0.9165179069976659,
+        "pos": 0.5166031228160877
+      },
+      "RB2|Coimbra": {
+        "vencedor": "3-1-2",
+        "neg": -0.3360597940408351,
+        "pos": 11.061673989087227
+      },
+      "RB2|Bragança": {
+        "vencedor": "3-1-2",
+        "neg": -0.5112285217576769,
+        "pos": 7.879417412606038
+      },
+      "RB2|Évora": {
+        "vencedor": "3-1-2",
+        "neg": -0.9100237570512281,
+        "pos": 0.6345810955117097
+      },
+      "RB3|Coimbra": {
+        "vencedor": "3-6-2",
+        "neg": -0.32359333834886134,
+        "pos": 11.288149691276304
+      },
+      "RB3|Bragança": {
+        "vencedor": "3-1-2",
+        "neg": -0.4979940034081348,
+        "pos": 8.119846361330609
+      },
+      "RB3|Évora": {
+        "vencedor": "3-1-2",
+        "neg": -0.8837520377998569,
+        "pos": 1.1118543648493953
+      },
+      "RB4|Coimbra": {
+        "vencedor": "3-6-0",
+        "neg": null,
+        "pos": 12.783894909155068
+      },
+      "RB4|Bragança": {
+        "vencedor": "3-1-0",
+        "neg": null,
+        "pos": 9.332702140619155
+      },
+      "RB4|Évora": {
+        "vencedor": "3-6-0",
+        "neg": null,
+        "pos": 1.754755927877409
+      },
+      "RB5|Coimbra": {
+        "vencedor": "3-1-2",
+        "neg": -0.7792376909577363,
+        "pos": 3.0105463968689685
+      },
+      "RB5|Bragança": {
+        "vencedor": "3-1-2",
+        "neg": -0.8082199907955274,
+        "pos": 2.484030531494415
+      },
+      "RB5|Évora": {
+        "vencedor": "3-1-2",
+        "neg": -0.9324712176895114,
+        "pos": 0.22678239666550554
+      },
+      "RB6|Coimbra": {
+        "vencedor": "3-1-2",
+        "neg": -0.7069608806097626,
+        "pos": 4.323585305438752
+      },
+      "RB6|Bragança": {
+        "vencedor": "3-1-2",
+        "neg": -0.7640071253372657,
+        "pos": 3.2872371523536295
+      },
+      "RB6|Évora": {
+        "vencedor": "3-1-2",
+        "neg": -0.9300763255386895,
+        "pos": 0.2702899416265417
+      },
+      "RB7|Coimbra": {
+        "vencedor": "3-1-2",
+        "neg": -0.4988169908327877,
+        "pos": 8.104895307118285
+      },
+      "RB7|Bragança": {
+        "vencedor": "3-1-2",
+        "neg": -0.6062728908082984,
+        "pos": 6.152764645236948
+      },
+      "RB7|Évora": {
+        "vencedor": "3-1-2",
+        "neg": -0.8806868425634905,
+        "pos": 1.167539177008885
+      },
+      "RB8|Coimbra": {
+        "vencedor": "3-6-0",
+        "neg": null,
+        "pos": 10.745203282670138
+      },
+      "RB8|Bragança": {
+        "vencedor": "3-1-0",
+        "neg": null,
+        "pos": 8.22292809355317
+      },
+      "RB8|Évora": {
+        "vencedor": "3-6-0",
+        "neg": null,
+        "pos": 2.0872816761961657
+      }
+    },
+    "exemplos_de_falha": [],
+    "biconditional_ok": 84,
+    "biconditional_falhas": 0,
+    "biconditional_casos_maus": []
+  },
+  "criterios": {
+    "(i) degenerescencia 24/24 na faixa larga": true,
+    "(ii) dominancia 24/24": true,
+    "(iii) >=8 celulas com limiar em [0.4,2.6] sob mutacao": true,
+    "(iv) preditor bilateral 960/960 sob mutacao": true,
+    "(v) controlo negativo degrada sob mutacao": true,
+    "(vi) biconditional na fronteira sob mutacao": true
+  }
+}

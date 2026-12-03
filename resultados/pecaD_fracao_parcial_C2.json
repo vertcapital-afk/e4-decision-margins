@@ -1,0 +1,795 @@
+{
+ "meta": {
+  "motor": {
+   "nome": "C2",
+   "alfa_parede": 0.4,
+   "desvao": 0.0,
+   "lambda_empirico": "C2"
+  },
+  "gerado_por": "studies/a15_expedito/pecaD_fracao_parcial.py",
+  "decisao": "DECISOES_Artigo15 §35.11",
+  "entradas": {
+   "grelha_expedito_C2.json": "20f287cbee4df22faf370fe8be63361c501b5b051b60a8b166767caff1a8d8d3",
+   "d1_regra_do_equipamento_C2.json": "28c1cea94a42d197894babddc6047f80d60c20412592fdea40ac70c4bcfb032f"
+  },
+  "quotas": {
+   "multi_split": {
+    "aquecimento[1]": 0.89,
+    "arrefecimento[1]": 0.11
+   },
+   "bc_ar_agua": {
+    "aquecimento[4]": 0.89,
+    "arrefecimento[2]": 0.11
+   },
+   "bc_alta_temp": {
+    "aquecimento[7]": 0.89,
+    "arrefecimento[4]": 0.11
+   },
+   "gshp": {
+    "aqs[5]": 0.25,
+    "aquecimento[5]": 0.65,
+    "arrefecimento[3]": 0.1
+   },
+   "combi_biomassa": {
+    "aqs[3]": 0.25,
+    "aquecimento[3]": 0.75
+   }
+  },
+  "migracao": "PREREGISTO_migracao_C2_2026-12-02.md (DECISOES_Artigo15 §35.13)"
+ },
+ "resumo": {
+  "celulas_ms_so_arrefecimento": [
+   "RB3|Coimbra",
+   "RB4|Coimbra",
+   "RB4|Évora",
+   "RB8|Coimbra",
+   "RB8|Évora"
+  ],
+  "folga_L_nas_cinco": [
+   1.0299250597080203,
+   5.153407110828539
+  ],
+  "quota_ms_em_falta_nas_cinco": [
+   50.29369318550278,
+   57.59727297409612
+  ],
+  "quota_ms_excede_folga_nas_cinco": 5,
+  "vencedor_E_MS_nas_cinco": {
+   "RB3|Coimbra": "3-1-1",
+   "RB4|Coimbra": "3-6-2",
+   "RB4|Évora": "3-1-1",
+   "RB8|Coimbra": "3-6-2",
+   "RB8|Évora": "3-1-1"
+  },
+  "parciais_do_vencedor_E_MS_nas_cinco": {
+   "RB3|Coimbra": [
+    "combi_biomassa"
+   ],
+   "RB4|Coimbra": [
+    "bc_ar_agua",
+    "combi_biomassa"
+   ],
+   "RB4|Évora": [
+    "combi_biomassa"
+   ],
+   "RB8|Coimbra": [
+    "bc_ar_agua",
+    "combi_biomassa"
+   ],
+   "RB8|Évora": [
+    "combi_biomassa"
+   ]
+  },
+  "vencedor_E_MS_igual_L_nas_outras": 19,
+  "vencedor_E_REV_nas_cinco": {
+   "RB3|Coimbra": "3-1-1",
+   "RB4|Coimbra": "3-1-1",
+   "RB4|Évora": "3-1-1",
+   "RB8|Coimbra": "3-1-1",
+   "RB8|Évora": "3-1-1"
+  },
+  "folga_E_REV_nas_cinco": [
+   1.0299250597080345,
+   9.703497568031395
+  ],
+  "parciais_do_vencedor_E_REV": [
+   "combi_biomassa"
+  ],
+  "vencedor_E_REV": [
+   "3-1-1"
+  ],
+  "parciais_do_vencedor_L": [
+   "combi_biomassa",
+   "multi_split"
+  ],
+  "combi_so_aqs": 24,
+  "quota_combi_em_falta": [
+   35.51161987738219,
+   74.82159351068093
+  ],
+  "vencedor_E": [
+   "6-1-1"
+  ]
+ },
+ "celulas": {
+  "RB1|Coimbra": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 282.75644250875456,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 282.7564425087544,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 5.176885113592448,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 63.37028335700798,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 5.176885113592448,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 5.176885113592448,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 287.93332762234684,
+   "fin30_E_do_vencedor_L": 346.12672586576235
+  },
+  "RB1|Bragança": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 464.88862671311597,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 464.88862671311574,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 5.1768851135925615,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 63.37028335700798,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 5.1768851135925615,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 5.1768851135925615,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 470.0655118267083,
+   "fin30_E_do_vencedor_L": 528.2589100701238
+  },
+  "RB1|Évora": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 353.55162755454046,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 353.5516275545398,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 5.1768851135925615,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 63.37028335700798,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 5.1768851135925615,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 5.1768851135925615,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 358.72851266813234,
+   "fin30_E_do_vencedor_L": 416.92191091154774
+  },
+  "RB2|Coimbra": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 240.01713238630026,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 240.01713238630015,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 6.348372285255607,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 53.009979789603214,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 6.348372285255607,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 6.348372285255607,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 246.36550467155575,
+   "fin30_E_do_vencedor_L": 293.02711217590337
+  },
+  "RB2|Bragança": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 386.9729536662133,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 386.97295366621313,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 6.348372285255721,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 53.009979789603214,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 6.348372285255721,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 6.348372285255721,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 393.32132595146885,
+   "fin30_E_do_vencedor_L": 439.98293345581635
+  },
+  "RB2|Évora": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 304.95690140645166,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 304.9569014064512,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 6.348372285255607,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 53.009979789603214,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 6.348372285255607,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 6.348372285255607,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 311.3052736917068,
+   "fin30_E_do_vencedor_L": 357.96688119605443
+  },
+  "RB3|Coimbra": {
+   "vencedor_grelha": "3-6-1",
+   "fin30_grelha": 149.68004101167668,
+   "vencedor_L": "3-6-1",
+   "fin30_L": 149.6800410116766,
+   "segundo_L": "3-1-1",
+   "folga_L_eur_m2": 3.4806289379980626,
+   "ms_so_arrefecimento": true,
+   "quota_ms_em_falta_eur_m2": 51.245909097915515,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 37.33294754652656,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa",
+    "multi_split"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 4.493149887911926,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 9.703497568031395,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 162.86416751770605,
+   "fin30_E_do_vencedor_L": 238.25889765611868
+  },
+  "RB3|Bragança": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 227.75970162873367,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 227.75970162873358,
+   "segundo_L": "3-1-2",
+   "folga_L_eur_m2": 8.365401951071988,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 37.33294754652656,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 9.703497568031423,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 9.703497568031423,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 237.463199196765,
+   "fin30_E_do_vencedor_L": 265.09264917526014
+  },
+  "RB3|Évora": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 191.22142638666134,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 191.22142638666097,
+   "segundo_L": "3-6-1",
+   "folga_L_eur_m2": 7.9880889518665015,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 37.33294754652656,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 9.703497568031395,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 9.703497568031395,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 200.92492395469236,
+   "fin30_E_do_vencedor_L": 228.55437393318752
+  },
+  "RB4|Coimbra": {
+   "vencedor_grelha": "3-6-1",
+   "fin30_grelha": 125.56886528295968,
+   "vencedor_L": "3-6-1",
+   "fin30_L": 125.56886528295958,
+   "segundo_L": "3-6-0",
+   "folga_L_eur_m2": 1.0299250597080203,
+   "ms_so_arrefecimento": true,
+   "quota_ms_em_falta_eur_m2": 50.29369318550278,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 35.51161987738219,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa",
+    "multi_split"
+   ],
+   "vencedor_E_MS": "3-6-2",
+   "folga_E_MS_eur_m2": 0.4425115501463779,
+   "parciais_do_vencedor_E_MS": [
+    "bc_ar_agua",
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 1.0299250597080345,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 148.52308526000246,
+   "fin30_E_do_vencedor_L": 211.37417834584454
+  },
+  "RB4|Bragança": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 186.54542523618534,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 186.54542523618525,
+   "segundo_L": "3-1-0",
+   "folga_L_eur_m2": 1.373927032263225,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 35.51161987738219,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 1.373927032263225,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 1.373927032263225,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 196.5719045695741,
+   "fin30_E_do_vencedor_L": 222.05704511356743
+  },
+  "RB4|Évora": {
+   "vencedor_grelha": "3-6-1",
+   "fin30_grelha": 159.589763327147,
+   "vencedor_L": "3-6-1",
+   "fin30_L": 159.58976332714673,
+   "segundo_L": "3-6-0",
+   "folga_L_eur_m2": 5.153407110828539,
+   "ms_so_arrefecimento": true,
+   "quota_ms_em_falta_eur_m2": 50.29369318550278,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 35.51161987738219,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa",
+    "multi_split"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 5.153407110828596,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 5.153407110828596,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 175.47358140314515,
+   "fin30_E_do_vencedor_L": 245.3950763900317
+  },
+  "RB5|Coimbra": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 296.9149700420412,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 296.9149700420409,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 2.3166805757947486,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 74.82159351068093,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 2.3166805757947486,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 2.3166805757947486,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 299.23165061783567,
+   "fin30_E_do_vencedor_L": 371.73656355272186
+  },
+  "RB5|Bragança": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 466.7062653353616,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 466.70626533536125,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 2.3166805757947486,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 74.82159351068093,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 2.3166805757947486,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 2.3166805757947486,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 469.022945911156,
+   "fin30_E_do_vencedor_L": 541.5278588460421
+  },
+  "RB5|Évora": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 371.59197148660854,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 371.5919714866078,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 2.3166805757947486,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 74.82159351068093,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 2.3166805757947486,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 2.3166805757947486,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 373.90865206240255,
+   "fin30_E_do_vencedor_L": 446.41356499728874
+  },
+  "RB6|Coimbra": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 262.68875482203003,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 262.6887548220298,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 3.421108730660194,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 70.51462597181157,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 3.421108730660194,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 3.421108730660194,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 266.10986355269,
+   "fin30_E_do_vencedor_L": 333.20338079384135
+  },
+  "RB6|Bragança": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 414.08706131924976,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 414.0870613192495,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 3.421108730660194,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 70.51462597181157,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 3.421108730660194,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 3.421108730660194,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 417.50817004990967,
+   "fin30_E_do_vencedor_L": 484.601687291061
+  },
+  "RB6|Évora": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 337.6234418901902,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 337.62344189018944,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 3.421108730660194,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 70.51462597181157,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 3.421108730660194,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 3.421108730660194,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 341.04455062084963,
+   "fin30_E_do_vencedor_L": 408.138067862001
+  },
+  "RB7|Coimbra": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 190.53197835687232,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 190.53197835687214,
+   "segundo_L": "3-6-1",
+   "folga_L_eur_m2": 2.1663337792677453,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 55.23047196116021,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 5.806205512180412,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 5.806205512180412,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 196.33818386905256,
+   "fin30_E_do_vencedor_L": 245.76245031803236
+  },
+  "RB7|Bragança": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 261.54489541610695,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 261.5448954161067,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 5.806205512180384,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 55.23047196116021,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 5.806205512180384,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 5.806205512180384,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 267.3511009282871,
+   "fin30_E_do_vencedor_L": 316.77536737726695
+  },
+  "RB7|Évora": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 228.88131967643383,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 228.88131967643338,
+   "segundo_L": "6-1-1",
+   "folga_L_eur_m2": 5.806205512180355,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 55.23047196116021,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 5.806205512180355,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 5.806205512180355,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 234.68752518861373,
+   "fin30_E_do_vencedor_L": 284.11179163759357
+  },
+  "RB8|Coimbra": {
+   "vencedor_grelha": "3-6-1",
+   "fin30_grelha": 157.9515962908711,
+   "vencedor_L": "3-6-1",
+   "fin30_L": 157.951596290871,
+   "segundo_L": "3-6-0",
+   "folga_L_eur_m2": 1.3842210023854022,
+   "ms_so_arrefecimento": true,
+   "quota_ms_em_falta_eur_m2": 57.59727297409612,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 50.98074754866248,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa",
+    "multi_split"
+   ],
+   "vencedor_E_MS": "3-6-2",
+   "folga_E_MS_eur_m2": 0.8284936478115696,
+   "parciais_do_vencedor_E_MS": [
+    "bc_ar_agua",
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 1.3842210023854022,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 174.80710647267296,
+   "fin30_E_do_vencedor_L": 266.5296168136296
+  },
+  "RB8|Bragança": {
+   "vencedor_grelha": "3-1-1",
+   "fin30_grelha": 208.44504541787745,
+   "vencedor_L": "3-1-1",
+   "fin30_L": 208.4450454178773,
+   "segundo_L": "3-1-0",
+   "folga_L_eur_m2": 1.7627760832833985,
+   "ms_so_arrefecimento": false,
+   "quota_ms_em_falta_eur_m2": 0.0,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 50.98074754866248,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 1.7627760832833985,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 1.7627760832833985,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 215.2763203193963,
+   "fin30_E_do_vencedor_L": 259.4257929665398
+  },
+  "RB8|Évora": {
+   "vencedor_grelha": "3-6-1",
+   "fin30_grelha": 188.2589534545192,
+   "vencedor_L": "3-6-1",
+   "fin30_L": 188.2589534545189,
+   "segundo_L": "3-1-1",
+   "folga_L_eur_m2": 4.154554424298539,
+   "ms_so_arrefecimento": true,
+   "quota_ms_em_falta_eur_m2": 57.59727297409612,
+   "combi_so_aqs": true,
+   "quota_combi_em_falta_eur_m2": 50.98074754866248,
+   "parciais_do_vencedor_L": [
+    "combi_biomassa",
+    "multi_split"
+   ],
+   "vencedor_E_MS": "3-1-1",
+   "folga_E_MS_eur_m2": 5.266107458387069,
+   "parciais_do_vencedor_E_MS": [
+    "combi_biomassa"
+   ],
+   "vencedor_E_REV": "3-1-1",
+   "folga_E_REV_eur_m2": 5.266107458387069,
+   "parciais_do_vencedor_E_REV": [
+    "combi_biomassa"
+   ],
+   "vencedor_E": "6-1-1",
+   "fin30_E_do_vencedor_E": 199.24478278033646,
+   "fin30_E_do_vencedor_L": 296.83697397727747
+  }
+ }
+}

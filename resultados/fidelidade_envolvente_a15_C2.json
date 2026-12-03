@@ -1,0 +1,321 @@
+{
+  "celulas": {
+    "RB1|Coimbra": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 282.75644250875456,
+      "fin30_motor_m2": 282.7564425087544,
+      "desvio_abs_m2": 1.7053025658242404e-13,
+      "desvio_rel": 6.030994557343968e-16,
+      "folga_2o_m2": 5.1768851135925615,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB1|Bragança": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 464.88862671311597,
+      "fin30_motor_m2": 464.88862671311574,
+      "desvio_abs_m2": 2.2737367544323206e-13,
+      "desvio_rel": 4.890927899243814e-16,
+      "folga_2o_m2": 5.1768851135925615,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB1|Évora": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 353.55162755454046,
+      "fin30_motor_m2": 353.5516275545398,
+      "desvio_abs_m2": 6.821210263296962e-13,
+      "desvio_rel": 1.929339234124924e-15,
+      "folga_2o_m2": 5.1768851135925615,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB2|Coimbra": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 240.01713238630026,
+      "fin30_motor_m2": 240.01713238630015,
+      "desvio_abs_m2": 1.1368683772161603e-13,
+      "desvio_rel": 4.736613448853334e-16,
+      "folga_2o_m2": 6.348372285255664,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB2|Bragança": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 386.9729536662133,
+      "fin30_motor_m2": 386.97295366621313,
+      "desvio_abs_m2": 1.7053025658242404e-13,
+      "desvio_rel": 4.406774555348289e-16,
+      "folga_2o_m2": 6.348372285255607,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB2|Évora": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 304.95690140645166,
+      "fin30_motor_m2": 304.9569014064512,
+      "desvio_abs_m2": 4.547473508864641e-13,
+      "desvio_rel": 1.4911856357051906e-15,
+      "folga_2o_m2": 6.348372285255721,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB3|Coimbra": {
+      "vencedor": "3-6-1",
+      "fin30_envolvente_m2": 149.68004101167668,
+      "fin30_motor_m2": 149.6800410116766,
+      "desvio_abs_m2": 8.526512829121202e-14,
+      "desvio_rel": 5.696492846668879e-16,
+      "folga_2o_m2": 3.4806289379980626,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB3|Bragança": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 227.75970162873367,
+      "fin30_motor_m2": 227.75970162873358,
+      "desvio_abs_m2": 8.526512829121202e-14,
+      "desvio_rel": 3.7436441864593305e-16,
+      "folga_2o_m2": 8.365401951072045,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB3|Évora": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 191.22142638666134,
+      "fin30_motor_m2": 191.22142638666097,
+      "desvio_abs_m2": 3.694822225952521e-13,
+      "desvio_rel": 1.9322218727107356e-15,
+      "folga_2o_m2": 7.9880889518665015,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB4|Coimbra": {
+      "vencedor": "3-6-1",
+      "fin30_envolvente_m2": 125.56886528295968,
+      "fin30_motor_m2": 125.56886528295958,
+      "desvio_abs_m2": 9.947598300641403e-14,
+      "desvio_rel": 7.922026115490707e-16,
+      "folga_2o_m2": 1.0299250597079492,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB4|Bragança": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 186.54542523618534,
+      "fin30_motor_m2": 186.54542523618525,
+      "desvio_abs_m2": 8.526512829121202e-14,
+      "desvio_rel": 4.57074346279239e-16,
+      "folga_2o_m2": 1.3739270322631398,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB4|Évora": {
+      "vencedor": "3-6-1",
+      "fin30_envolvente_m2": 159.589763327147,
+      "fin30_motor_m2": 159.58976332714673,
+      "desvio_abs_m2": 2.8421709430404007e-13,
+      "desvio_rel": 1.7809230891671723e-15,
+      "folga_2o_m2": 5.153407110828255,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB5|Coimbra": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 296.9149700420412,
+      "fin30_motor_m2": 296.9149700420409,
+      "desvio_abs_m2": 2.8421709430404007e-13,
+      "desvio_rel": 9.5723396588524e-16,
+      "folga_2o_m2": 2.3166805757948055,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB5|Bragança": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 466.7062653353616,
+      "fin30_motor_m2": 466.70626533536125,
+      "desvio_abs_m2": 3.410605131648481e-13,
+      "desvio_rel": 7.307819467985332e-16,
+      "folga_2o_m2": 2.3166805757948055,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB5|Évora": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 371.59197148660854,
+      "fin30_motor_m2": 371.5919714866078,
+      "desvio_abs_m2": 7.389644451905042e-13,
+      "desvio_rel": 1.988644809074236e-15,
+      "folga_2o_m2": 2.3166805757948055,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB6|Coimbra": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 262.68875482203003,
+      "fin30_motor_m2": 262.6887548220298,
+      "desvio_abs_m2": 2.2737367544323206e-13,
+      "desvio_rel": 8.655630333216071e-16,
+      "folga_2o_m2": 3.421108730660194,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB6|Bragança": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 414.08706131924976,
+      "fin30_motor_m2": 414.0870613192495,
+      "desvio_abs_m2": 2.8421709430404007e-13,
+      "desvio_rel": 6.863703816258984e-16,
+      "folga_2o_m2": 3.421108730660251,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB6|Évora": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 337.6234418901902,
+      "fin30_motor_m2": 337.62344189018944,
+      "desvio_abs_m2": 7.389644451905042e-13,
+      "desvio_rel": 2.1887237481301704e-15,
+      "folga_2o_m2": 3.421108730660251,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB7|Coimbra": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 190.53197835687232,
+      "fin30_motor_m2": 190.53197835687214,
+      "desvio_abs_m2": 1.7053025658242404e-13,
+      "desvio_rel": 8.95021707395573e-16,
+      "folga_2o_m2": 2.166333779267717,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB7|Bragança": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 261.54489541610695,
+      "fin30_motor_m2": 261.5448954161067,
+      "desvio_abs_m2": 2.2737367544323206e-13,
+      "desvio_rel": 8.693485494392475e-16,
+      "folga_2o_m2": 5.806205512180327,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB7|Évora": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 228.88131967643383,
+      "fin30_motor_m2": 228.88131967643338,
+      "desvio_abs_m2": 4.547473508864641e-13,
+      "desvio_rel": 1.986825973955999e-15,
+      "folga_2o_m2": 5.806205512180355,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB8|Coimbra": {
+      "vencedor": "3-6-1",
+      "fin30_envolvente_m2": 157.9515962908711,
+      "fin30_motor_m2": 157.951596290871,
+      "desvio_abs_m2": 8.526512829121202e-14,
+      "desvio_rel": 5.398180853721452e-16,
+      "folga_2o_m2": 1.3842210023854022,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB8|Bragança": {
+      "vencedor": "3-1-1",
+      "fin30_envolvente_m2": 208.44504541787745,
+      "fin30_motor_m2": 208.4450454178773,
+      "desvio_abs_m2": 1.4210854715202004e-13,
+      "desvio_rel": 6.817554567782118e-16,
+      "folga_2o_m2": 1.7627760832833417,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    },
+    "RB8|Évora": {
+      "vencedor": "3-6-1",
+      "fin30_envolvente_m2": 188.2589534545192,
+      "fin30_motor_m2": 188.2589534545189,
+      "desvio_abs_m2": 3.126388037344441e-13,
+      "desvio_rel": 1.6606849129753282e-15,
+      "folga_2o_m2": 4.154554424298539,
+      "verificacoes": {
+        "i_reconstrucao_ok": true,
+        "ii_enumeracao_ok": true
+      }
+    }
+  },
+  "resumo": {
+    "n": 24,
+    "verificacao_i_ok": 24,
+    "verificacao_ii_ok": 24,
+    "desvio_abs_max_m2": 7.389644451905042e-13,
+    "desvio_rel_max": 2.1887237481301704e-15,
+    "folga_2o_min_m2": 1.0299250597079492,
+    "tolerancia_grelha_m2": 1e-09
+  },
+  "controlo_negativo": {
+    "celula": "RB1|Coimbra",
+    "perturbacao_m2": 1e-06,
+    "desvio_detectado_m2": 1.0000001680054993e-06,
+    "ok": true
+  },
+  "meta": {
+    "motor": {
+      "nome": "C2",
+      "alfa_parede": 0.4,
+      "desvao": 0.0,
+      "lambda_empirico": "C2"
+    },
+    "gerado_por": "studies/a15_expedito/fidelidade_envolvente_a15.py",
+    "entradas": {
+      "studies/a15_expedito/resultados/grelha_expedito_C2.json": "20f287cbee4df22faf370fe8be63361c501b5b051b60a8b166767caff1a8d8d3"
+    },
+    "migracao": "PREREGISTO_migracao_C2_2026-12-02.md (DECISOES_Artigo15 §35.13)"
+  },
+  "valido": true
+}

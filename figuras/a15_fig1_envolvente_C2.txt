@@ -1,0 +1,18 @@
+A15 — Figura 1: envolvente inferior e margens, caso público RB3|Coimbra (C2)
+entrada: resultados/caso_publico_RB3_Coimbra_C2.json  sha256_lf 78ec59a3e74dcfbd2f6a23100ab24a3fb884d030e3aedc0adf516fb5ae118625
+vencedor de base: 3-6-1  FIN30 149.680041011677 €/m²
+
+margens (Eq. 4, aritmética exacta; iguais às expected do caso público a 5e-13):
+  aqs            d- -0.805765700763 (0-6-1)   d+ — (—)
+  aquecimento    d- -0.689748543869 (3-0-1)   d+ +0.188299492738 (3-1-1)
+  arrefecimento  d- — (—)   d+ — (—)
+
+envolvente do aquecimento em D = (-1, +3] (mínimo confirmado nos extremos de cada troço):
+  3-0-1  de d = -0.999999999 a -0.689748545
+  3-6-1  de d = -0.689748543 a +0.188299492
+  3-1-1  de d = +0.188299494 a +3.000000000
+
+rectas do aquecimento (custo em €/m² = a + b·d):
+  3-0-1  a = 189.913177  b = 98.761741
+  3-6-1  a = 149.680041  b = 40.431590
+  3-1-1  a = 153.160670  b = 21.947053

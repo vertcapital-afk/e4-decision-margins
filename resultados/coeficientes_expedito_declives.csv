@@ -1,0 +1,25 @@
+# Declives nacionais [EUR ou kgCO2eq por kWh util]. grupo=rb4_rb8 aplica-se so' a RB4/RB8 na posicao 0 de aquecimento/arrefecimento (climatizacao instalada de origem).
+categoria,posicao,nome,fonte,eficiencia,grupo,b_fin30_eur_por_kwh_util,b_lcgwp30_kg_por_kwh_util
+aqs,0,Esquentador gás (BAU),gas,0.75,geral,4.20704895499767,8.120000000000001
+aqs,1,Esquentador gás condensação,gas,0.92,geral,3.4296594741828836,6.619565217391304
+aqs,2,Caldeira mural cond. AQS,gas,0.97,geral,3.2528729033487114,6.278350515463917
+aqs,3,Caldeira biomassa (combi),biomassa,0.88,geral,2.041596063570531,1.1250000000000004
+aqs,4,Termoacumulador eléctrico,electricidade,0.95,geral,5.434728721224747,0.4894736842105264
+aqs,5,GSHP (AQS),electricidade,3.0,geral,1.720997428387838,0.1550000000000002
+aqs,6,BC AQS (HPWH 200L),electricidade,2.8,geral,1.8439258161298286,0.1660714285714288
+aqs,7,SAHP (painel+BC),electricidade,3.2,geral,1.613435089113595,0.14531249999999998
+aquecimento,0,Radiadores eléct. (defeito),electricidade,1.0,geral,5.16299228516351,0.4649999999999999
+aquecimento,0,Radiadores eléct. (defeito),electricidade,1.0,rb4_rb8,1.6134350891135951,0.1453124999999995
+aquecimento,1,Multi-Split (reversível),electricidade,4.5,geral,1.1473316189252243,0.10333333333333333
+aquecimento,2,Caldeira gás condensação,gas,0.97,geral,3.2528729033487145,6.278350515463919
+aquecimento,3,Caldeira biomassa (combi),biomassa,0.88,geral,2.041596063570528,1.1250000000000002
+aquecimento,4,BC ar-água + fancoils,electricidade,3.8,geral,1.3586821803061868,0.12236842105263167
+aquecimento,5,GSHP + fancoils,electricidade,4.5,geral,1.1473316189252243,0.10333333333333333
+aquecimento,6,Salamandra pellets,biomassa,0.85,geral,2.1136523952259596,1.1647058823529417
+aquecimento,7,BC Alta Temp. + rad.,electricidade,3.2,geral,1.613435089113597,0.14531249999999984
+arrefecimento,0,Portátil (BAU),electricidade,2.8,geral,1.8439258161298329,0.16607142857142038
+arrefecimento,0,Portátil (BAU),electricidade,2.8,rb4_rb8,1.147331618925223,0.10333333333332871
+arrefecimento,1,Multi-Split,electricidade,5.5,geral,0.9387258700297391,0.08454545454544736
+arrefecimento,2,BC ar-água,electricidade,4.5,geral,1.147331618925234,0.10333333333332981
+arrefecimento,3,GSHP,electricidade,5.0,geral,1.032598457032694,0.0929999999999992
+arrefecimento,4,BC Alta Temp.,electricidade,3.5,geral,1.475140652903852,0.13285714285713157

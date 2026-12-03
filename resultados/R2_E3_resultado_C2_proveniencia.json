@@ -1,0 +1,24 @@
+{
+ "script_original": "C:\\Users\\sftadeu\\auditorias\\R2_E3_independente.py",
+ "sha256_script_original": "35ae1f3e0c3e030857f6aa7238f1f2f351ff136ef49ba2a8dc8f7f8a0dbd9df5",
+ "substituicao": {
+  "antes": "ROOT = Path(r'C:\\Users\\sftadeu\\e4-auditoria-2')",
+  "depois": "ROOT = Path(r'<pasta temporária>')",
+  "ocorrencias": 1
+ },
+ "grelha": {
+  "caminho": "studies/a15_expedito/resultados/grelha_expedito_C2.json",
+  "sha256_lf": "20f287cbee4df22faf370fe8be63361c501b5b051b60a8b166767caff1a8d8d3",
+  "celulas": 24
+ },
+ "d1": {
+  "caminho": "studies/a15_expedito/resultados/d1_regra_do_equipamento_C2.json",
+  "sha256_lf": "28c1cea94a42d197894babddc6047f80d60c20412592fdea40ac70c4bcfb032f"
+ },
+ "motor_pedido": "C2",
+ "migracao": "PREREGISTO_migracao_C2_2026-12-02.md §4, linha 5, e §8",
+ "resultado": {
+  "caminho": "studies/a15_expedito/resultados/R2_E3_resultado_C2.txt",
+  "sha256": "7bbfa38d276ec49412529219ce2f7294df9f7130e4388290bcc6455d6d814380"
+ }
+}

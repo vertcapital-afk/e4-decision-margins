@@ -1,0 +1,928 @@
+{
+ "meta": {
+  "motor": {
+   "nome": "C2",
+   "alfa_parede": 0.4,
+   "desvao": 0.0,
+   "lambda_empirico": "C2"
+  },
+  "decisao": "DECISOES_Artigo15 §34 (c)",
+  "eixo": "fin30",
+  "dominio_d": {
+   "inf": -1,
+   "inf_incluido": false,
+   "sup": 3,
+   "sup_incluido": true
+  },
+  "entradas": [
+   {
+    "caminho": "studies/a15_expedito/resultados/grelha_expedito_C2.json",
+    "sha256_lf": "20f287cbee4df22faf370fe8be63361c501b5b051b60a8b166767caff1a8d8d3"
+   },
+   {
+    "caminho": "studies/a15_expedito/resultados/coeficientes_expedito_declives.csv",
+    "sha256_lf": "b4bf8786d1354d50cacf37971875a2c627201e039cb048bd4f70c450429aff55"
+   },
+   {
+    "caminho": "studies/a15_expedito/resultados/coeficientes_expedito_f0.csv",
+    "sha256_lf": "70e682dfeb3530e04c7ab7be77d3e32592a6616c0226f4328194038d457c8282"
+   }
+  ],
+  "configuracao": "F0 [EUR/m2 ou kgCO2eq/m2] com envolvente=BAU(0), stpv=0, iluminacao=0. F0 e' independente da cidade (verificado).",
+  "aritmetica": "Fraction exacta sobre os float que a cadeia le",
+  "tol_nucleo": 1e-09,
+  "stpv_do_catalogo": 0,
+  "q_aqs_kwh": 0.0,
+  "migracao": "PREREGISTO_migracao_C2_2026-12-02.md (DECISOES_Artigo15 §35.13)"
+ },
+ "inventario_ramos": {
+  "medidas.usos_renovados": [
+   "min(stpv.prod_termica, n['aqs'])"
+  ],
+  "energia.UsoFinal": [],
+  "finance": []
+ },
+ "totais": {
+  "celulas": 24,
+  "curvas": 7680,
+  "catalogo_fixo_320_por_rb": true,
+  "celulas_com_empate_inicial": 0,
+  "empates_iniciais": 0,
+  "identicos_ao_vencedor": 0,
+  "omissoes_do_nucleo": 0,
+  "curvas_com_saturacao_interna": 0,
+  "celula_folga_min": "RB4|Coimbra",
+  "folga_min_eur_m2": 1.0299250597079601,
+  "folga_min_relativa": 0.004963894311832504,
+  "d_min_abs_global": -0.11902165315906883
+ },
+ "controlos_negativos": {
+  "cn1_empate_forcado": {
+   "celula": "RB4|Coimbra",
+   "rival": "3-6-0",
+   "empates": [
+    "3-6-1"
+   ],
+   "disparou": true
+  },
+  "cn2_joelho_solar": {
+   "stpv_1": {
+    "q_kwh": 1260.0,
+    "celulas_com_joelho_interno": 24
+   },
+   "stpv_3": {
+    "q_kwh": 1500.0,
+    "celulas_com_joelho_interno": 24
+   },
+   "disparou": true
+  },
+  "cn3_inventario_sintetico": {
+   "apanhado": [
+    "max(0.0, x - q)"
+   ],
+   "disparou": true
+  }
+ },
+ "celulas": {
+  "RB1|Coimbra": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 5.176885113592555,
+   "folga_min_relativa": 0.01830863717077736,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.7731094972482051,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 6,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.8621268600626114,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 23,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB1|Bragança": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 5.176885113592555,
+   "folga_min_relativa": 0.01113575341731736,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.7731094972482051,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 5,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.9476394477982559,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 22,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB1|Évora": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 5.176885113592555,
+   "folga_min_relativa": 0.01464251529373584,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.7731094972482051,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 3,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.8928873148406918,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 14,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB2|Coimbra": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 6.348372285255667,
+   "folga_min_relativa": 0.026449663080876058,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8220657371615533,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 6,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.7413590183441684,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 25,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB2|Bragança": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 6.348372285255667,
+   "folga_min_relativa": 0.016405209266204965,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8220657371615533,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 5,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.9098906542038582,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 23,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB2|Évora": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 6.348372285255667,
+   "folga_min_relativa": 0.02081727698562378,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8220657371615533,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 3,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.8088444110511804,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 15,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB3|Coimbra": {
+   "vencedor": "3-6-1",
+   "segundo": "3-1-1",
+   "folga_min_eur_m2": 3.4806289379980577,
+   "folga_min_relativa": 0.023253794657408802,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8057657007633934,
+     "rival_d_min_abs": "0-6-1",
+     "cruzamentos_em_D": 7,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": 0.18829949273828323,
+     "rival_d_min_abs": "3-1-1",
+     "cruzamentos_em_D": 37,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB3|Bragança": {
+   "vencedor": "3-1-1",
+   "segundo": "3-1-2",
+   "folga_min_eur_m2": 8.365401951072032,
+   "folga_min_relativa": 0.036729069678482,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8057657007633929,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 3,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.7248508953157846,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 31,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB3|Évora": {
+   "vencedor": "3-1-1",
+   "segundo": "3-6-1",
+   "folga_min_eur_m2": 7.988088951866512,
+   "folga_min_relativa": 0.04177402659738617,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8057657007633929,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 3,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.2666851727775814,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 22,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB4|Coimbra": {
+   "vencedor": "3-6-1",
+   "segundo": "3-6-0",
+   "folga_min_eur_m2": 1.0299250597079601,
+   "folga_min_relativa": 0.008202073478860417,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8033217332893855,
+     "rival_d_min_abs": "0-6-1",
+     "cruzamentos_em_D": 7,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": 1.3588549556091447,
+     "rival_d_min_abs": "3-1-1",
+     "cruzamentos_em_D": 7,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB4|Bragança": {
+   "vencedor": "3-1-1",
+   "segundo": "3-1-0",
+   "folga_min_eur_m2": 1.37392703226313,
+   "folga_min_relativa": 0.007365107080613742,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8033217332893855,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 5,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.5389839915246034,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 18,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB4|Évora": {
+   "vencedor": "3-6-1",
+   "segundo": "3-6-0",
+   "folga_min_eur_m2": 5.153407110828276,
+   "folga_min_relativa": 0.032291589406421885,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8033217332893855,
+     "rival_d_min_abs": "0-6-1",
+     "cruzamentos_em_D": 7,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": 0.3531899521663753,
+     "rival_d_min_abs": "3-1-1",
+     "cruzamentos_em_D": 31,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB5|Coimbra": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 2.3166805757947926,
+   "folga_min_relativa": 0.0078025051261873596,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": 0.4272633025795836,
+     "rival_d_min_abs": "6-1-1",
+     "cruzamentos_em_D": 5,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.8357957459297657,
+     "rival_d_min_abs": "3-0-1",
+     "cruzamentos_em_D": 20,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB5|Bragança": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 2.3166805757947926,
+   "folga_min_relativa": 0.004963894311832504,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": 0.4272633025795836,
+     "rival_d_min_abs": "6-1-1",
+     "cruzamentos_em_D": 4,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.9398979769335023,
+     "rival_d_min_abs": "3-0-1",
+     "cruzamentos_em_D": 18,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB5|Évora": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 2.3166805757947926,
+   "folga_min_relativa": 0.00623447424476522,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": 0.4272633025795836,
+     "rival_d_min_abs": "6-1-1",
+     "cruzamentos_em_D": 3,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.8737126425043652,
+     "rival_d_min_abs": "3-0-1",
+     "cruzamentos_em_D": 14,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB6|Coimbra": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 3.421108730660244,
+   "folga_min_relativa": 0.01302343045852124,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": 0.6794867562551794,
+     "rival_d_min_abs": "6-1-1",
+     "cruzamentos_em_D": 6,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.793230817818764,
+     "rival_d_min_abs": "3-0-1",
+     "cruzamentos_em_D": 20,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB6|Bragança": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 3.421108730660244,
+   "folga_min_relativa": 0.00826181025739093,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": 0.6794867562551794,
+     "rival_d_min_abs": "6-1-1",
+     "cruzamentos_em_D": 4,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.9307506425068109,
+     "rival_d_min_abs": "3-0-1",
+     "cruzamentos_em_D": 20,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB6|Évora": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 3.421108730660244,
+   "folga_min_relativa": 0.010132912310552586,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": 0.6794867562551794,
+     "rival_d_min_abs": "6-1-1",
+     "cruzamentos_em_D": 3,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.8490319589698337,
+     "rival_d_min_abs": "3-0-1",
+     "cruzamentos_em_D": 14,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB7|Coimbra": {
+   "vencedor": "3-1-1",
+   "segundo": "3-6-1",
+   "folga_min_eur_m2": 2.1663337792677084,
+   "folga_min_relativa": 0.011369922245860996,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8238817730934475,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 9,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.11902165315906883,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 22,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB7|Bragança": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 5.80620551218039,
+   "folga_min_relativa": 0.022199651432473808,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8238817730934475,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 5,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.7895357798927435,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 22,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB7|Évora": {
+   "vencedor": "3-1-1",
+   "segundo": "6-1-1",
+   "folga_min_eur_m2": 5.80620551218039,
+   "folga_min_relativa": 0.02536775618206212,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8238817730934475,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 3,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.4494628913495737,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 16,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB8|Coimbra": {
+   "vencedor": "3-6-1",
+   "segundo": "3-6-0",
+   "folga_min_eur_m2": 1.3842210023853476,
+   "folga_min_relativa": 0.00876357716471745,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8203209497809788,
+     "rival_d_min_abs": "0-6-1",
+     "cruzamentos_em_D": 11,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": 1.3210402519284348,
+     "rival_d_min_abs": "3-1-1",
+     "cruzamentos_em_D": 6,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB8|Bragança": {
+   "vencedor": "3-1-1",
+   "segundo": "3-1-0",
+   "folga_min_eur_m2": 1.762776083283319,
+   "folga_min_relativa": 0.008456790516413652,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8203209497809788,
+     "rival_d_min_abs": "0-1-1",
+     "cruzamentos_em_D": 8,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": -0.5622940479089283,
+     "rival_d_min_abs": "3-6-1",
+     "cruzamentos_em_D": 10,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  },
+  "RB8|Évora": {
+   "vencedor": "3-6-1",
+   "segundo": "3-1-1",
+   "folga_min_eur_m2": 4.154554424298548,
+   "folga_min_relativa": 0.0220682966098727,
+   "empates_iniciais": [],
+   "identicos_ao_vencedor": [],
+   "por_uso": {
+    "aqs": {
+     "d_min_abs": -0.8203209497809788,
+     "rival_d_min_abs": "0-6-1",
+     "cruzamentos_em_D": 12,
+     "omissoes_do_nucleo": []
+    },
+    "aquecimento": {
+     "d_min_abs": 0.3087093514233357,
+     "rival_d_min_abs": "3-1-1",
+     "cruzamentos_em_D": 15,
+     "omissoes_do_nucleo": []
+    },
+    "arrefecimento": {
+     "d_min_abs": null,
+     "rival_d_min_abs": null,
+     "cruzamentos_em_D": 0,
+     "omissoes_do_nucleo": []
+    }
+   },
+   "saturacoes_internas": {
+    "aqs": 0,
+    "aquecimento": 0,
+    "arrefecimento": 0,
+    "d_joelho_aqs": -1.0
+   },
+   "triplos_no_catalogo": 320
+  }
+ }
+}
