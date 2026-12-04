@@ -1,2 +1,2 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Text files keep LF on checkout on every platform, so that SHA256SUMS.txt checks out as published
+* text=auto eol=lf

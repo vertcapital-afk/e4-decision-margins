@@ -3291,21 +3291,21 @@ L 499.293125 377.082672
    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="250.461125" y="414.448914" transform="rotate(-0 250.461125 414.448914)">shift of the useful need, d (scale of the factor 1 + d)</text>
   </g>
   <g id="text_41">
-   <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #333333" transform="translate(62.616594 458.732031)">† Cooling λ provisional in Tadeu (2026a); inside the margins in all 24 cells. No margin on one side: no switch in D = (−1, +3].</text>
+   <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #333333" transform="translate(59.097687 458.732031)">† Cooling λ provisional in the source study; inside the margins in all 24 cells. No margin on one side: no switch in D = (−1, +3].</text>
    <text style="font-size: 6px; font-family: 'DejaVu Sans'; fill: #333333" transform="translate(101.810187 466.938672)">Dashed at +300 %: end of D; RB4|Évora, heating: occupancy at +313 %, switch already at +35 %.</text>
   </g>
   <g id="legend_1">
    <g id="patch_14">
-    <path d="M 23.405141 437.466156 
-L 33.965141 437.466156 
-L 33.965141 432.846156 
-L 23.405141 432.846156 
+    <path d="M 19.323969 437.466156 
+L 29.883969 437.466156 
+L 29.883969 432.846156 
+L 19.323969 432.846156 
 z
 " style="fill: #dcdcdc; stroke: #dcdcdc; stroke-linejoin: miter"/>
    </g>
    <g id="text_42">
     <!-- winner holds (margins $d^-_u$, $d^+_u$) -->
-    <g transform="translate(39.245141 437.466156)">
+    <g transform="translate(35.163969 437.466156)">
      <text>
       <tspan x="0" y="-0.375763" style="font-size: 6.6px; font-family: 'DejaVu Sans'">w</tspan>
       <tspan x="5.392838" y="-0.375763" style="font-size: 6.6px; font-family: 'DejaVu Sans'">i</tspan>
@@ -3350,11 +3350,11 @@ z
 " style="stroke: #1a1a1a; stroke-linejoin: miter"/>
     </defs>
     <g>
-     <use xlink:href="#m2415e67746" x="28.685141" y="445.583125" style="fill: #ffffff; stroke: #1a1a1a; stroke-linejoin: miter"/>
+     <use xlink:href="#m2415e67746" x="24.603969" y="445.583125" style="fill: #ffffff; stroke: #1a1a1a; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="text_43">
-    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="39.245141" y="447.893125" transform="rotate(-0 39.245141 447.893125)">method step (13790 → 52016 monthly)</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="35.163969" y="447.893125" transform="rotate(-0 35.163969 447.893125)">method step (13790 → 52016 monthly)</text>
    </g>
    <g id="line2d_354">
     <defs>
@@ -3371,11 +3371,11 @@ z
 " style="stroke: #1a1a1a"/>
     </defs>
     <g>
-     <use xlink:href="#m99f9f77fbf" x="182.531141" y="435.156156" style="fill: #ffffff; stroke: #1a1a1a"/>
+     <use xlink:href="#m99f9f77fbf" x="178.449969" y="435.156156" style="fill: #ffffff; stroke: #1a1a1a"/>
     </g>
    </g>
    <g id="text_44">
-    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="193.091141" y="437.466156" transform="rotate(-0 193.091141 437.466156)">occupancy (λ − 1)</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="189.009969" y="437.466156" transform="rotate(-0 189.009969 437.466156)">occupancy (λ − 1)</text>
    </g>
    <g id="line2d_355">
     <defs>
@@ -3388,7 +3388,7 @@ z
 " style="stroke: #c4411a"/>
     </defs>
     <g>
-     <use xlink:href="#m70c2ecff1b" x="182.531141" y="445.056672" style="fill: #c4411a; stroke: #c4411a"/>
+     <use xlink:href="#m70c2ecff1b" x="178.449969" y="445.056672" style="fill: #c4411a; stroke: #c4411a"/>
     </g>
     <defs>
      <path id="m4257116826" d="M -0 2.25 
@@ -3400,20 +3400,20 @@ z
 " style="stroke: #c4411a"/>
     </defs>
     <g>
-     <use xlink:href="#m4257116826" x="182.531141" y="445.056672" style="fill-opacity: 0; stroke: #c4411a"/>
+     <use xlink:href="#m4257116826" x="178.449969" y="445.056672" style="fill-opacity: 0; stroke: #c4411a"/>
     </g>
    </g>
    <g id="text_45">
-    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="193.091141" y="447.366672" transform="rotate(-0 193.091141 447.366672)">occupancy, λ &gt; 1 (conditional on BAU efficiency)</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="189.009969" y="447.366672" transform="rotate(-0 189.009969 447.366672)">occupancy, λ &gt; 1 (conditional on the installed unit)</text>
    </g>
    <g id="line2d_356">
-    <path d="M 362.182109 435.156156 
-L 367.462109 435.156156 
-L 372.742109 435.156156 
+    <path d="M 366.263281 435.156156 
+L 371.543281 435.156156 
+L 376.823281 435.156156 
 " style="fill: none; stroke: #4d4d4d; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="text_46">
-    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="378.022109" y="437.466156" transform="rotate(-0 378.022109 437.466156)">envelope (392 configurations)</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="382.103281" y="437.466156" transform="rotate(-0 382.103281 437.466156)">envelope (392 configurations)</text>
    </g>
    <g id="line2d_357">
     <defs>
@@ -3430,11 +3430,11 @@ z
 " style="stroke: #c4411a"/>
     </defs>
     <g>
-     <use xlink:href="#m9df4fec064" x="367.462109" y="445.056672" style="fill: #c4411a; stroke: #c4411a"/>
+     <use xlink:href="#m9df4fec064" x="371.543281" y="445.056672" style="fill: #c4411a; stroke: #c4411a"/>
     </g>
    </g>
    <g id="text_47">
-    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="378.022109" y="447.366672" transform="rotate(-0 378.022109 447.366672)">filled: crosses the margin</text>
+    <text style="font-size: 6.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="382.103281" y="447.366672" transform="rotate(-0 382.103281 447.366672)">filled: crosses the margin</text>
    </g>
   </g>
  </g>

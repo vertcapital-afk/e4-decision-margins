@@ -89,11 +89,13 @@ CONFIG = {
            # So' em C2 (DECISOES §35.14, decisor 03/12/2026): o A11 aceite (R2corr, l. 107) nao chama «rebound» aos
            # lambda > 1 de RB4 e RB8 e le os resultados nesses factores como condicionais a' eficiencia do BAU; e e'
            # o A11 que da' o lambda do arrefecimento como provisorio. C0 fica com o texto da figura versionada.
-           "texto": {"pt": {"reb": "ocupação do A11, λ > 1 (condicional à eficiência do BAU)",
-                            "nota": ("† λ do arrefecimento provisório no A11; dentro das margens nas 24 células. "
+           # Parecer 44 do Astra (DECISOES §35.29): a nota deixa de citar o estudo de origem (o ano pode mudar com o
+           # volume, e a mascara da copia anonima trocava o nome por XXXX) e «BAU» passa a «unidade instalada» (§3.3).
+           "texto": {"pt": {"reb": "ocupação do A11, λ > 1 (condicional à unidade instalada)",
+                            "nota": ("† λ do arrefecimento provisório no estudo de origem; dentro das margens nas 24 células. "
                                      "Margem ausente de um lado: nenhuma troca em D = (−1, +3].")},
-                     "en": {"reb": "occupancy, λ > 1 (conditional on BAU efficiency)",
-                            "nota": ("† Cooling λ provisional in Tadeu (2026a); inside the margins in all 24 cells. "
+                     "en": {"reb": "occupancy, λ > 1 (conditional on the installed unit)",
+                            "nota": ("† Cooling λ provisional in the source study; inside the margins in all 24 cells. "
                                      "No margin on one side: no switch in D = (−1, +3].")}}},
 }
 

@@ -12,7 +12,7 @@ source studies cited in the manuscript.
 | Path | What it is |
 |---|---|
 | `margens_independentes_p39.py` | The external auditor's independent implementation of the margins. Standard library only; reproduces the public case without the engine and without any other file of this repository. |
-| `resultados/` | 18 files: the result files from which the manuscript's numbers are read, the external auditor's result for test D1, and the two coefficient files from which the public case is built. Byte-for-byte as written by the scripts. |
+| `resultados/` | 18 files: the stored results used to check the reported system choices and margins, the external auditor's result for test D1, and the two coefficient files from which the public case is built. Byte-for-byte as written by the scripts. |
 | `figuras/` | Figures 1-3 of the manuscript (SVG) and, for each, the text file with the plotted values written by the same script. |
 | `producao_requer_motor_privado/` | The 20 scripts that wrote the files in `resultados/` and `figuras/`. They need the proprietary engine (see below) and are provided for transparency only. |
 | `SHA256SUMS.txt` | SHA-256 of every other file (see "Line endings and checksums"). |
@@ -26,15 +26,16 @@ D = (-1, +3] and the expected result (winner, FIN30 and the margins per end use)
 
     python margens_independentes_p39.py --check resultados/caso_publico_RB3_Coimbra_C2.json
 
-prints `Reproduced: RB3|Coimbra` (Python 3, standard library only; checked with Python 3.10). The script recalculates
+prints `Reproduced: RB3|Coimbra` (Python 3, standard library only; checked with Python 3.10 and 3.14). The script recalculates
 the winner and the margins in exact rational arithmetic and asserts that they equal the stored `expected` block; a
-change of 1e-6 in the heating slope of the rival `3-1-1` makes it fail. This is the case of Figure 1 and Sections 2.3-2.4.
+change of 1e-6 in the heating slope of the rival `3-1-1` makes it fail. This is the case of Figure 1 and Sections 2.3-2.4. Run it with standard Python and assertions enabled, not with `-O`,
+`-OO` or `PYTHONOPTIMIZE`; use `SHA256SUMS.txt` to check file integrity.
 `source_sha256_lf` in the same file gives the SHA-256 of the three files in `resultados/` from which the case was built
 (`grelha_expedito_C2.json` and the two `coeficientes_expedito_*.csv`).
 
 ## The result files
 
-Field names and free-text notes inside the files are in Portuguese. `meta` blocks record the engine configuration, the
+Field names and free-text notes inside the files are in Portuguese. Where present, `meta` blocks record the engine configuration, the
 SHA-256 of the inputs and the pre-registration under which each file was produced.
 
 | File | What it holds | Manuscript |
@@ -58,7 +59,8 @@ SHA-256 of the inputs and the pre-registration under which each file was produce
 
 `A11` and `A13` in file names and fields are internal labels of the two source studies; `C2` is the engine
 configuration of the first of them in its accepted version (wall absorptance 0.40, no added attic resistance, its
-occupancy factors). `C0` (earlier configuration) does not appear here.
+occupancy factors). Earlier configurations (`C0`) appear in the scripts and provenance records for traceability only; their result files
+are not included.
 
 ## Figures
 
@@ -71,12 +73,17 @@ the figure shows, and refuse to draw if they differ from the registered values.
 The scripts in `producao_requer_motor_privado/` import the building-energy and financial engine (`e4`) and a private
 helper that applies the engine configuration (`motor_a11`); neither is published. The scripts contain no copy of the
 engine; they are included so that every step from the engine to the result files is documented. The result files are
-the published record of those runs. `correr_auditor_E3.py` runs the auditor's own script for test D1, which is
-identified by its SHA-256 in `R2_E3_resultado_C2_proveniencia.json`.
+the published record of those runs. `correr_auditor_E3.py` checks the auditor's own script for test D1 by its SHA-256 (recorded in
+`R2_E3_resultado_C2_proveniencia.json`) and runs it in a temporary copy in which only the input root is changed.
 
 ## What is not here
 
+What can be checked here are the reported system choices and margins, from the stored results, and the public case,
+from its inputs. Repeating the full workflow also needs private inputs, the engine and the separate D1 implementation.
+
 - The engine and its calibration inputs.
+- The external auditor's original script for test D1 (identified by its SHA-256, as above).
+- The aggregated survey tables behind Table 4 of the manuscript.
 - The ICESD 2020 microdata (statistically confidential). The manuscript uses only weighted aggregates (its Table 4).
 - Pre-registration records: they are listed, with dates, commits and SHA-256, in the Supplementary Material (S4), and will
   be published here after acceptance, with the list of records of the literature search (S5).
@@ -84,8 +91,11 @@ identified by its SHA-256 in `R2_E3_resultado_C2_proveniencia.json`.
 ## Line endings and checksums
 
 Text files (`.py`, `.md`, `.csv`, `.json`, `.txt`, `.svg` and `LICENSE`) are published with LF line endings.
-`SHA256SUMS.txt` lists the SHA-256 of each file as published: for text files, of the LF form. On Linux or macOS:
-`sha256sum -c SHA256SUMS.txt`.
+`SHA256SUMS.txt` lists the SHA-256 of each file as published: for text files, of the LF form. On Linux or macOS: `sha256sum -c SHA256SUMS.txt`.
+The repository's `.gitattributes` keeps LF on checkout on every platform; `SHA256SUMS.txt` excludes itself and
+`.gitattributes`. The anonymous copy for review masks identifying terms, which changes a few files (among them
+`resultados/R2_E3_resultado_C2_proveniencia.json`): their checksums differ in that copy, while the standalone case and
+its verifier are unchanged.
 
 ## Licence
 
