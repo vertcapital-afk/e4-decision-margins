@@ -12,7 +12,8 @@ source studies cited in the manuscript.
 | Path | What it is |
 |---|---|
 | `margens_independentes_p39.py` | The external auditor's independent implementation of the margins. Standard library only; reproduces the public case without the engine and without any other file of this repository. |
-| `resultados/` | 18 files: the stored results used to check the reported system choices and margins, the external auditor's result for test D1, and the two coefficient files from which the public case is built. Byte-for-byte as written by the scripts. |
+| `resultados/` | 18 archived result and coefficient files, plus the revised method-step input and output. |
+| `verify_method_step.py` | Standalone check of the seasonal-to-monthly method step across 24 cells and 320 triples per cell. |
 | `figuras/` | Figures 1-3 of the manuscript (SVG) and, for each, the text file with the plotted values written by the same script. |
 | `producao_requer_motor_privado/` | The 20 scripts that wrote the files in `resultados/` and `figuras/`. They need the proprietary engine (see below) and are provided for transparency only. |
 | `SHA256SUMS.txt` | SHA-256 of every other file (see "Line endings and checksums"). |
@@ -50,7 +51,8 @@ SHA-256 of the inputs and the pre-registration under which each file was produce
 | `R2_E3_resultado_C2.txt`, `R2_E3_resultado_C2_proveniencia.json` | The external auditor's independent run of D1 and of the contrast rule Dp, and its provenance (SHA-256 of the auditor's script and inputs) | Sections 2.4, 3.1, Figure 2 |
 | `r0_ensaio_motor_C2.json` | R0: margins against the engine, blocks B0-B3 | Section 3.2, Table 2 |
 | `r0_alargamento_dominio_C2.json` | R0-D: the rest of D, blocks B4-B5 | Section 3.2, Table 2 |
-| `robustez_migracao_metodo_mensal_A13aceite_C2.json` | The method step (seasonal to monthly method) of the second source study, with margins per use and on the total; the 74 finite margins of R0 | Section 3.3, Figure 3; Supplementary S2 |
+| `robustez_migracao_metodo_mensal_A13aceite_C2.json` | Archived seasonal-to-monthly calculation. Source of the baseline margins per use and on the total, including the 74 finite margins of R0 | Supplementary S2 |
+| `t4_method_step_verified_time_C2.json`, `entrada_t4_A13_s1_hora_verificada.json` | Revised method-step results for all 24 cells and published Table S1 values (verified solar time) | Section 3.3, Figure 3 |
 | `regua_ocupacao_a11_C2.json` | Margins per use in the 24 cells and the empirical occupancy of the first source study | Sections 2.4, 3.3, Figure 3 |
 | `ponte_envolvente_a11_C2.json` | The 392 envelope configurations of the first source study, against the margins and the engine | Section 3.3, Figure 3 |
 | `eixo_arrefecimento_C2.json` | Cooling: dominance diagnostic and its mutation control | Section 3.4 |
@@ -62,11 +64,18 @@ configuration of the first of them in its accepted version (wall absorptance 0.4
 occupancy factors). Earlier configurations (`C0`) appear in the scripts and provenance records for traceability only; their result files
 are not included.
 
+## Checking the method step in Section 3.3
+
+The update of 7 December 2026 uses the seasonal and monthly values reported in Table S1 of the second source study, in verified solar time. The deposit includes those values for the 24 cells. Run with Python 3 and assertions enabled from the deposit root:
+
+    python verify_method_step.py
+
+The verifier recalculates the financial cost of each of the 320 triples per cell and checks the choices, costs and margin flags. Only RB3|Coimbra switches. Figure 3 and its plotted values use this update. The archived calculation and historical producers document the earlier runs and the baseline margins. The original Figure 3 producer references the archived calculation for its method-step markers.
+
 ## Figures
 
 `figuras/a15_fig{1,2,3}_*_en.svg` are Figures 1-3 as submitted. The `.txt` beside each lists the values drawn; the
-drawing scripts (`producao_requer_motor_privado/figura*.py`) recount from the result files, before drawing, the numbers
-the figure shows, and refuse to draw if they differ from the registered values.
+archived drawing scripts (`producao_requer_motor_privado/figura*.py`) document the rendering of the figures.
 
 ## What needs the private engine, and why
 

@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "configuration": "C2",
+    "method": "Monthly/seasonal ratios from published Table S1 (verified solar time)",
+    "cells": 24,
+    "triples_per_cell": 320,
+    "decimal_precision": 28,
+    "sources_sha256_lf": {
+      "entrada_t4_A13_s1_hora_verificada.json": "5ae6c2746a08279b9c60d20ba95ef0e9a22a0d5ad4c5540339b7c76101c2b979",
+      "grelha_expedito_C2.json": "20f287cbee4df22faf370fe8be63361c501b5b051b60a8b166767caff1a8d8d3",
+      "robustez_migracao_metodo_mensal_A13aceite_C2.json": "085568eeab7bc66b2055f0ebfc1f6d8febaf3858ae64fe53b700f721bd32f3c9",
+      "coeficientes_expedito_declives.csv": "b4bf8786d1354d50cacf37971875a2c627201e039cb048bd4f70c450429aff55",
+      "coeficientes_expedito_f0.csv": "70e682dfeb3530e04c7ab7be77d3e32592a6616c0226f4328194038d457c8282"
+    },
+    "switches": [
+      "RB3|Coimbra"
+    ],
+    "flagged_by_per_use_margin": [
+      "RB3|Coimbra"
+    ],
+    "flagged_by_total_need_margin": [
+      "RB4|Bragança",
+      "RB8|Bragança"
+    ]
+  },
+  "celulas": {
+    "RB1|Coimbra": {
+      "r_h": "1.125380480538825205621397578",
+      "r_c": "1.124818355640535372848948375",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "1079.56583620241963048297801",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "297.9351961597473514483762141",
+      "fin30_escolha_sazonal_eur_m2": "297.9351961597473514483762141",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB1|Bragança": {
+      "r_h": "1.077859981261913223273996059",
+      "r_c": "1.756801592568015925680159257",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "2425.92682223686678035801910",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "497.4605926191612954147459232",
+      "fin30_escolha_sazonal_eur_m2": "497.4605926191612954147459232",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB1|Évora": {
+      "r_h": "1.009669678147939017504234896",
+      "r_c": "0.7437142202885275933134875200",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "-999.12734622451736965606674",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "342.0770674109889213227412999",
+      "fin30_escolha_sazonal_eur_m2": "342.0770674109889213227412999",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB2|Coimbra": {
+      "r_h": "1.064595955286287225872514720",
+      "r_c": "1.381232421375607261569930964",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "675.38793837581075773511401",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "247.2667306219811569882444917",
+      "fin30_escolha_sazonal_eur_m2": "247.2667306219811569882444917",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB2|Bragança": {
+      "r_h": "1.021073276581538975129360708",
+      "r_c": "2.814895681707908782144590005",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "1956.22653890226111084638847",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "406.1882533360950948015732348",
+      "fin30_escolha_sazonal_eur_m2": "406.1882533360950948015732348",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB2|Évora": {
+      "r_h": "0.9441704661766074253279985112",
+      "r_c": "0.7057125613372169303838988166",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "-1873.38213082873966424578977",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "286.3073283054469922426574833",
+      "fin30_escolha_sazonal_eur_m2": "286.3073283054469922426574833",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB3|Coimbra": {
+      "r_h": "1.258335080729712728035227511",
+      "r_c": "1.060550176732749346857230675",
+      "vencedor_sazonal": "3-6-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "816.669967922838507004305862",
+      "perda_eur_m2": "1.2945754165758253180367756",
+      "fin30_vencedor_mensal_eur_m2": "159.1375183807626516480764270",
+      "fin30_escolha_sazonal_eur_m2": "160.4320937973384769661132026",
+      "sinal_por_uso": true,
+      "sinal_total": false
+    },
+    "RB3|Bragança": {
+      "r_h": "1.124220281589734450187132418",
+      "r_c": "2.047058823529411764705882353",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "2772.32314570662274334636794",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "246.6904506605409460895490152",
+      "fin30_escolha_sazonal_eur_m2": "246.6904506605409460895490152",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB3|Évora": {
+      "r_h": "1.093333333333333333333333333",
+      "r_c": "0.7160860460689130020940415001",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "-935.27947728277361425851894",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "186.1606088734698507917453896",
+      "fin30_escolha_sazonal_eur_m2": "186.1606088734698507917453896",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB4|Coimbra": {
+      "r_h": "1.318974724101103595585617658",
+      "r_c": "0.96",
+      "vencedor_sazonal": "3-6-1",
+      "vencedor_mensal": "3-6-1",
+      "delta_kwh": "485.580001311140240121039517",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "132.0211853075094649746530316",
+      "fin30_escolha_sazonal_eur_m2": "132.0211853075094649746530316",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB4|Bragança": {
+      "r_h": "1.150621768897582786083554562",
+      "r_c": "1.764809384164222873900293255",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "2083.08535004677086296987918",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "199.9794189307449883147065538",
+      "fin30_escolha_sazonal_eur_m2": "199.9794189307449883147065538",
+      "sinal_por_uso": false,
+      "sinal_total": true
+    },
+    "RB4|Évora": {
+      "r_h": "1.113410266613609231993633108",
+      "r_c": "0.7567075507857416634725948639",
+      "vencedor_sazonal": "3-6-1",
+      "vencedor_mensal": "3-6-1",
+      "delta_kwh": "-670.551692331402157193723340",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "158.0616580393441730671840753",
+      "fin30_escolha_sazonal_eur_m2": "158.0616580393441730671840753",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB5|Coimbra": {
+      "r_h": "1.187482279557697760136092997",
+      "r_c": "0.9782874867357766712921394172",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "992.166877085372635263202854",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "314.5252914689316101524489777",
+      "fin30_escolha_sazonal_eur_m2": "314.5252914689316101524489777",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB5|Bragança": {
+      "r_h": "1.131689696289541979378550887",
+      "r_c": "1.470249747879219315417927271",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "2718.31253117403020213311558",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "512.2613533936959493403036063",
+      "fin30_escolha_sazonal_eur_m2": "512.2613533936959493403036063",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB5|Évora": {
+      "r_h": "1.080524926230781177201428793",
+      "r_c": "0.7974873551966062979278838310",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "-353.69988806990304832714894",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "368.3164633206577953411979752",
+      "fin30_escolha_sazonal_eur_m2": "368.3164633206577953411979752",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB6|Coimbra": {
+      "r_h": "1.164847253956164847253956165",
+      "r_c": "1.064350064350064350064350064",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "819.887975334402216992468478",
+      "perda_eur_m2": "0E-24",
+      "fin30_vencedor_mensal_eur_m2": "275.914554082156026186684389",
+      "fin30_escolha_sazonal_eur_m2": "275.914554082156026186684389",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB6|Bragança": {
+      "r_h": "1.103635689875241898958290443",
+      "r_c": "1.969082477039192507047376557",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "2738.81938108330373763018776",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "455.0031723791376903883333183",
+      "fin30_escolha_sazonal_eur_m2": "455.0031723791376903883333183",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB6|Évora": {
+      "r_h": "1.054209598069247192054209598",
+      "r_c": "0.7800171086398631308810949530",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "-684.59403937969769208392460",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "329.4475272403309353194757087",
+      "fin30_escolha_sazonal_eur_m2": "329.4475272403309353194757087",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB7|Coimbra": {
+      "r_h": "1.309868421052631578947368421",
+      "r_c": "0.9474039760663964485620536576",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "512.265295849924054031354443",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "196.8113738040159605420449594",
+      "fin30_escolha_sazonal_eur_m2": "196.8113738040159605420449594",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB7|Bragança": {
+      "r_h": "1.172404089672638589250539349",
+      "r_c": "1.796091317883085437564856451",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "2104.50245390076546512703972",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "285.1757282214208726759655071",
+      "fin30_escolha_sazonal_eur_m2": "285.1757282214208726759655071",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB7|Évora": {
+      "r_h": "1.161078717201166180758017493",
+      "r_c": "0.7947530364372469635627530364",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "-230.608161011737920649402155",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "227.6153995677003799142035307",
+      "fin30_escolha_sazonal_eur_m2": "227.6153995677003799142035307",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB8|Coimbra": {
+      "r_h": "1.415465268676277850589777195",
+      "r_c": "0.9119364054154763383430629735",
+      "vencedor_sazonal": "3-6-1",
+      "vencedor_mensal": "3-6-1",
+      "delta_kwh": "281.203885231622157891264291",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "164.2988092168569125210838021",
+      "fin30_escolha_sazonal_eur_m2": "164.2988092168569125210838021",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    },
+    "RB8|Bragança": {
+      "r_h": "1.221295060080106809078771696",
+      "r_c": "1.652258905299739357080799305",
+      "vencedor_sazonal": "3-1-1",
+      "vencedor_mensal": "3-1-1",
+      "delta_kwh": "1546.289390794425855426986926",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "224.1915134010976228781856853",
+      "fin30_escolha_sazonal_eur_m2": "224.1915134010976228781856853",
+      "sinal_por_uso": false,
+      "sinal_total": true
+    },
+    "RB8|Évora": {
+      "r_h": "1.215914604560892770499757399",
+      "r_c": "0.8489597528845280276187880440",
+      "vencedor_sazonal": "3-6-1",
+      "vencedor_mensal": "3-6-1",
+      "delta_kwh": "-84.618749073284050040545854",
+      "perda_eur_m2": "0E-25",
+      "fin30_vencedor_mensal_eur_m2": "191.0354608422218285871050899",
+      "fin30_escolha_sazonal_eur_m2": "191.0354608422218285871050899",
+      "sinal_por_uso": false,
+      "sinal_total": false
+    }
+  }
+}
